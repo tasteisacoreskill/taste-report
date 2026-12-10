@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Taste Report 2026</title>
+<meta name="description" content="Wrapped, but for your secondhand saves. Your top labels, your closet era and the one that got away. Free.">
+<meta property="og:title" content="Taste Report 2026">
+<meta property="og:description" content="Wrapped, but for your secondhand saves. Your top labels, your closet era and the one that got away. Free.">
+<meta property="og:image" content="__SITE__/og.png">
+<meta property="og:url" content="__SITE__/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#150B22">
+<script>
+(() => { const set = () => { const h = new Date().getHours(), day = h >= 7 && h < 19; document.documentElement.dataset.theme = day ? 'day' : 'night'; const m = document.querySelector('meta[name="theme-color"]'); if (m) m.setAttribute('content', day ? '#ffffff' : '#150B22'); }; set(); setInterval(set, 60000); })();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Archivo:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<style>
+{{include tokens.css}}
+:root {
+  /* Night is the default. Day mode swaps the background and text. */
+  --ink: #120f14;
+  --paper: #f7efe6;
+  --lilac: var(--royal);      /* the sync button */
+  --card: var(--ice);         /* tiles */
+  --card-hover: var(--jade);
+  --bg: #150B22; --fg: var(--paper-white); --accent: var(--periwinkle); --hl: var(--paper-white); --pop: var(--periwinkle); --label: #B9A6FF;
+  --muted: #cfc6de; --line: rgba(243,239,232,.3); --rule: rgba(243,239,232,.55);
+  --ctaBg: var(--periwinkle); --ctaFg: #150B22; --arrow: #150B22; --num: #B9A6FF;
+  --block: #5B3FB8; --blockFg: #fff; --blockBtn: var(--paper-white); --blockBtnFg: #150B22;
+  --done: var(--periwinkle); --doneBuy: #B9A6FF; --doneFg: #150B22; --doneLine: rgba(21,11,34,.22);
+  --dmChrome: #22163A; --dmTile: rgba(243,239,232,.14);
+  color-scheme: dark;
+}
+:root[data-theme="day"] {
+  --bg: #ffffff; --fg: #111111; --accent: var(--cobalt); --hl: var(--cobalt); --pop: #3B1478; --label: #3B1478;
+  --muted: #444444; --line: rgba(17,17,17,.18); --rule: #111111;
+  --ctaBg: #111111; --ctaFg: #ffffff; --arrow: var(--periwinkle); --num: var(--cobalt);
+  --block: #3B1478; --blockFg: #fff; --blockBtn: #ffffff; --blockBtnFg: #111111;
+  --done: var(--cobalt); --doneBuy: #3B1478; --doneFg: #ffffff; --doneLine: rgba(255,255,255,.28);
+  --dmChrome: #F1F1F3; --dmTile: #E6E6EA;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 var(--body); transition: background .4s, color .4s; }
+.wrap { max-width: 720px; margin: 0 auto; padding: 40px 20px 72px; display: grid; gap: 40px; }
+.mast .kicker { font: 700 13px var(--body); letter-spacing: .16em; text-transform: uppercase; color: var(--accent); }
+.mast h1 { font: 800 clamp(34px, 10.4vw, 124px)/.95 var(--display); letter-spacing: -.04em; margin: 10px 0 0; letter-spacing: -.02em; white-space: nowrap; }
+.mast h1 em { font-style: normal; font-weight: 800; color: var(--accent); }
+.mast p { font-size: 19px; max-width: 34ch; margin: 18px 0 0; }
+.mast .lede { font: 600 22px/1.35 var(--body); max-width: 30ch; margin-top: 20px; }
+.mast .blurb { font-size: 18px; max-width: 46ch; margin-top: 12px; color: var(--muted); }
+.mast .blurb:first-child { margin-top: 0; }
+.hero-act { margin-top: 14px; }
+.hero-act .row { margin-top: 22px; }
+/* Desktop: wider page, two-column hero, step headings in a left column */
+@media (min-width: 900px) {
+  .wrap { max-width: 1120px; padding: 56px 40px 88px; gap: 64px; }
+  .hero { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: start; margin-top: 28px; }
+  .hero-act { margin-top: 0; }
+  .mast .lede { font-size: 30px; line-height: 1.25; max-width: none; margin: 0; }
+  .mast .blurb { max-width: none; font-size: 19px; }
+  section { display: grid; grid-template-columns: 280px 1fr; column-gap: 48px; align-items: start; }
+  section > h2 { grid-row: 1 / span 20; font-size: 40px; margin: 0; }
+  section > *:not(h2) { grid-column: 2; }
+  section p { max-width: 64ch; }
+  .sites { grid-template-columns: repeat(3, 1fr); }
+  footer { padding-top: 8px; }
+}
+.row { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+.btn { font: 700 15px var(--body); padding: 13px 20px; border-radius: 999px; border: 0; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; transition: transform .15s, background .2s; }
+.btn.light { background: var(--fg); color: var(--bg); }
+.btn.ghost { background: transparent; color: var(--fg); border: 1.5px solid var(--muted); }
+.btn.accent { background: var(--lilac); color: #fff; cursor: grab; }
+.btn.accent:hover { background: var(--card); }
+.btn:hover { transform: translateY(-1px); }
+.btn:focus-visible, a:focus-visible, summary:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+.privacy { font-size: 15px; color: var(--muted); }
+section h2 { font: 700 36px/1.12 var(--display);  margin: 0 0 14px; }
+section h2 .n { font: 700 14px var(--body); letter-spacing: .12em; color: var(--accent); display: block; margin-bottom: 6px; text-transform: uppercase; }
+section p { margin: 0 0 12px; max-width: 60ch; }
+.sites { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 10px; }
+/* Each site is one big link: the whole card is clickable */
+.site { display: grid; grid-template-columns: 1fr auto; gap: 2px 10px; align-items: center; background: var(--card); color: var(--ink); border-radius: 14px; padding: 14px 16px; min-height: 64px; text-decoration: none;
+  transition: background .2s ease, transform .2s ease, box-shadow .2s ease; }
+.site b { font-weight: 700; }
+.site span { grid-column: 1; font-size: 14px; color: #3f3645; }
+.site i { grid-row: 1 / span 2; grid-column: 2; font-style: normal; font-size: 18px; transition: transform .2s ease; }
+.site:hover { background: var(--card-hover); transform: translateY(-3px); box-shadow: 0 8px 22px rgba(52,26,94,.28); }
+.site:hover i { transform: translate(3px, -3px); }
+.site:active { transform: translateY(-1px); }
+.site:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+details { border-top: 1px solid var(--line); padding: 14px 0; }
+details:last-child { border-bottom: 1px solid var(--line); }
+summary { cursor: pointer; font-weight: 700; }
+details p, details ol { margin: 10px 0 0; color: var(--muted); }
+code { font: 14px ui-monospace, Menlo, monospace; }
+.msg { font-size: 14px; color: var(--accent); min-height: 1.2em; }
+footer { font-size: 14px; color: var(--muted); }
+footer a { color: var(--fg); }
+.sub { font: 700 20px/1.3 var(--body); margin: 18px 0 6px; }
+.note { font-size: 15px; color: var(--muted); margin-top: 10px; }
+/* Sticker tag on the headline, pills under the buttons */
+.h1wrap { position: relative; display: inline-block; }
+.tag { position: absolute; right: -14px; top: -46px; transform: rotate(7deg); background: #F7CFDF; color: #120f14; border-radius: 14px; padding: 10px 16px; box-shadow: 4px 4px 0 #C8102E; font: 900 17px/1.1 var(--body); letter-spacing: .06em; text-transform: uppercase; white-space: nowrap; display: flex; align-items: center; gap: 8px; }
+.hrt { width: 15px; height: 14px; flex: 0 0 auto; }
+.hrt path { fill: #E4002B; }
+.pills { list-style: none; margin: 16px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.pills li { display: inline-flex; align-items: center; gap: 7px; font: 800 13px var(--body); letter-spacing: .02em; padding: 7px 13px 7px 11px; border-radius: 999px; color: #120f14; }
+.pills .p1 { background: #F7CFDF; } .pills .p2 { background: #A8D5BA; } .pills .p3 { background: #D7EFFF; }
+.pills .hrt { width: 13px; height: 12px; }
+@media (max-width: 700px) { .h1wrap { display: block; } .tag { position: static; display: inline-flex; margin-top: 14px; transform: rotate(-3deg); font-size: 14px; padding: 8px 13px; box-shadow: 3px 3px 0 #C8102E; } }
+/* v21 colors: step numbers, purchase tiles, phone note */
+.three li:nth-child(1) .num { background: var(--pink); } .three li:nth-child(2) .num { background: #A8D5BA; } .three li:nth-child(3) .num { background: #D7EFFF; }
+.site.buy { background: var(--pink); } .site.buy:hover { background: #f3b6cc; }
+.btn.accent:hover { background: #3459d6; }
+.phone-note { display: none; background: var(--pink); color: #1d1030; border-radius: 18px; padding: 18px; box-shadow: 5px 5px 0 var(--cherry); }
+.phone-note b { display: block; font: 800 20px/1.2 var(--display); }
+.phone-note p { margin: 6px 0 0; font-size: 15px; line-height: 1.45; color: #1d1030; }
+.phone-note form { display: grid; grid-template-columns: 1fr; gap: 8px; margin-top: 12px; }
+.phone-note input { font: 500 16px var(--body); padding: 13px 14px; border-radius: 12px; border: 2px solid #1d1030; background: #fff; color: #1d1030; width: 100%; }
+.phone-note input:focus-visible { outline: 3px solid var(--cherry); outline-offset: 2px; }
+.phone-note .btn { justify-content: center; background: #1d1030; color: #fff; }
+.phone-note .fine { font-size: 12px; opacity: .8; margin-top: 8px; }
+@media (max-width: 700px), (hover: none) and (pointer: coarse) { .phone-note { display: block; } }
+/* Suggestions box */
+.idea-form { display: grid; gap: 10px; max-width: 640px; }
+.idea-form textarea { font: 500 16px/1.45 var(--body); min-height: 110px; padding: 14px 16px; border-radius: 16px; border: 2px solid var(--fg); background: transparent; color: var(--fg); resize: vertical; }
+.idea-row { display: flex; gap: 10px; flex-wrap: wrap; }
+.idea-row input { flex: 1 1 240px; font: 500 15px var(--body); padding: 12px 16px; border-radius: 999px; border: 2px solid var(--fg); background: transparent; color: var(--fg); }
+.idea-form textarea:focus-visible, .idea-row input:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.idea-go { background: var(--pink); color: #1d1030; box-shadow: 3px 3px 0 var(--cherry); }
+.idea-go:disabled { opacity: .6; cursor: default; }
+.hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.ideas[data-url=""] { display: none; }
+/* Closet match invite */
+.invite { background: var(--pink); color: #1d1030; border-radius: 18px; padding: 18px 20px; box-shadow: 5px 5px 0 var(--cherry); max-width: 640px; }
+.invite[hidden] { display: none; }
+.inv-pill { display: inline-flex; align-items: center; gap: 6px; background: #fff; border-radius: 999px; padding: 4px 10px; font: 800 12px var(--body); }
+.invite b { display: block; font: 800 clamp(22px, 3vw, 28px)/1.1 var(--display); margin: 10px 0 6px; }
+.invite p { margin: 0; font-size: 15px; line-height: 1.45; color: #1d1030; }
+.invite .inv-go { margin-top: 12px; background: #1d1030; color: #fff; }
+.invite .fine { font-size: 12px; opacity: .8; margin-top: 8px; }
+.refresh { background: var(--card); color: #1d1030; border-radius: 14px; padding: 12px 16px; max-width: 640px; }
+.refresh b { font-weight: 800; }
+.phone-note .pn-send { width: 100%; justify-content: center; margin-top: 12px; background: #1d1030; color: #fff; }
+.phone-note .pn-how { font-size: 13px; margin-top: 8px; }
+.phone-note .pn-how strong { font-weight: 800; white-space: nowrap; }
+.phone-note .pn-more { margin-top: 12px; border-top: 1.5px solid rgba(29,16,48,.18); padding-top: 10px; }
+.phone-note .pn-more summary { font: 700 14px var(--body); cursor: pointer; }
+/* v26 hero CTA */
+.cta { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-top: 26px; }
+.cta-go { background: #D7EFFF; color: #111; font-size: 21px; padding: 20px 34px; box-shadow: 5px 5px 0 #1F45C8; }
+.cta-go:hover { background: #bfe3fb; transform: translate(-1px, -1px); box-shadow: 6px 6px 0 #1F45C8; }
+.cta-sample { font-size: 14px; padding: 10px 16px; }
+.pills .p3 { background: #D7EFFF; }
+@media (max-width: 700px) { .cta { margin-top: 16px; } .cta-go { width: 100%; justify-content: center; font-size: 18px; padding: 16px 20px; } .cta-sample { width: 100%; justify-content: center; } }
+/* 3 step overview */
+.three-h { font: 800 clamp(26px, 4vw, 38px)/1.1 var(--display); margin-bottom: 16px; }
+.three ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.three a { display: grid; grid-template-columns: 52px 1fr; column-gap: 14px; align-items: center; text-decoration: none; color: var(--fg); border: 1.5px solid var(--line); border-radius: 18px; padding: 16px 18px; transition: border-color .2s, transform .2s; }
+.three a:hover { border-color: var(--accent); transform: translateY(-2px); }
+.three .num { grid-row: 1 / span 2; width: 52px; height: 52px; border-radius: 50%; display: grid; place-items: center; background: var(--lilac); color: var(--ink); font: 800 26px var(--display); }
+.three b { font: 800 19px/1.2 var(--display); }
+.three a span:not(.num) { font-size: 15px; color: var(--muted); }
+@media (min-width: 900px) { .three ol { grid-template-columns: repeat(3, 1fr); } .three a { grid-template-columns: 1fr; row-gap: 6px; align-items: start; padding: 22px; } .three .num { grid-row: auto; margin-bottom: 8px; } }
+section h2 .n { font-size: 15px; }
+/* Phones: get to the point on the first screen */
+.blurb.short, .lede .short, .pills .short { display: none; }
+@media (max-width: 700px) {
+  .wrap { padding: 26px 18px 56px; gap: 34px; }
+  .mast h1 { font-size: clamp(34px, 10.6vw, 46px); margin-top: 6px; }
+  .mast .kicker { font-size: 11px; }
+  .mast .lede { font-size: 19px; line-height: 1.32; margin-top: 16px; }
+  .blurb.long, .lede .long, .pills .long { display: none; }
+  .lede .short, .pills .short { display: inline; }
+  .pills li { white-space: nowrap; }
+  .mast .blurb.short { display: block; font-size: 16px; line-height: 1.5; margin-top: 14px; }
+  .hero-act { margin-top: 0; }
+  .hero-act .row, .mast .row { margin-top: 16px !important; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .mast .row .btn { justify-content: center; padding: 13px 10px; }
+  .pills { margin-top: 12px; gap: 6px; }
+  .pills li { font-size: 12px; padding: 6px 10px 6px 9px; }
+  .three-h { font-size: 24px; margin-bottom: 12px; }
+  .three ol { gap: 8px; }
+  .three a { grid-template-columns: 40px 1fr; column-gap: 12px; padding: 12px 14px; border-radius: 14px; }
+  .three .num { width: 40px; height: 40px; font-size: 20px; }
+  .three b { font-size: 17px; }
+  .three a span:not(.num) { font-size: 14px; line-height: 1.4; }
+  section h2 { font-size: 30px; }
+}
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+@media (prefers-reduced-motion: reduce) { *, .site, .site i, .btn { transition: none !important; } .site:hover, .btn:hover { transform: none; } .site:hover i { transform: none; } }
+.wrap { max-width: 1200px; padding: 28px 56px 72px; gap: 64px; }
+.btn, .btn.light, .btn.ghost, .btn.accent { border-radius: 0; box-shadow: none; }
+.btn:hover { transform: none; }
+
+/* masthead */
+.mast .kicker { display: flex; justify-content: space-between; gap: 16px; font: 800 12px var(--body); letter-spacing: .22em; text-transform: uppercase; color: var(--fg); border-bottom: 1.5px solid var(--rule); padding-bottom: 12px; }
+.wrap > * { min-width: 0; }
+.mast h1 { font: 800 min(calc((100vw - 112px) / 8.6), 128px)/.86 var(--display); letter-spacing: -.045em; color: var(--hl); margin: 34px 0 0; white-space: nowrap; }
+.mast h1 em { font-style: normal; color: var(--pop); }
+.hero { border-top: 1.5px solid var(--rule); margin-top: 30px; padding-top: 26px; }
+@media (min-width: 900px) { .hero { grid-template-columns: 1.25fr 1fr; gap: 56px; } }
+.mast .lede { font: 700 30px/1.22 var(--body); letter-spacing: -.01em; max-width: 26ch; margin: 0; color: var(--fg); }
+.mast .blurb { font-size: 18px; color: var(--muted); max-width: 44ch; }
+.cta { gap: 26px; margin-top: 30px; }
+.cta-go { background: var(--ctaBg); color: var(--ctaFg); font: 800 15px var(--body); letter-spacing: .16em; text-transform: uppercase; padding: 20px 30px; box-shadow: none; }
+.cta-go::after { content: "→"; color: var(--arrow); margin-left: 4px; letter-spacing: 0; }
+.cta-go:hover { background: var(--ctaBg); box-shadow: none; opacity: .88; transform: none; }
+.cta .btn.cta-sample { background: none; border: 0; border-bottom: 1.5px solid var(--fg); border-radius: 0; padding: 0 0 2px; font: 700 16px var(--body); color: var(--fg); }
+.cta .btn.cta-sample:hover { color: var(--accent); border-color: var(--accent); }
+
+/* the facts line, in place of pills */
+.mast .pills { display: block; margin-top: 22px; border-bottom: 1px solid var(--line); }
+.mast .pills li, .mast .pills li.p1, .mast .pills li.p2, .mast .pills li.p3 { display: block; background: none; padding: 10px 0; border-radius: 0; border-top: 1px solid var(--line); color: var(--label); font: 800 15px/1.4 var(--body); letter-spacing: .1em; text-transform: uppercase; white-space: normal; }
+.pills .hrt { display: none; }
+
+/* 3 steps: big numerals under one top rule, no dividers */
+.three-h { font: 800 12px var(--body); letter-spacing: .22em; text-transform: uppercase; color: var(--label); margin-bottom: 12px; }
+.three ol { border-top: 1.5px solid var(--rule); gap: 0; }
+.three a { border: 0; border-radius: 0; padding: 22px 0 6px; display: block; }
+.three a:hover { transform: none; }
+.three a:hover b { color: var(--accent); }
+.three li .num, .three li:nth-child(n) .num { display: block; width: auto; height: auto; background: none; border-radius: 0; font: 800 64px/1 var(--display); letter-spacing: -.03em; color: var(--num); margin: 0 0 12px; }
+.three b { display: block; font: 800 21px/1.2 var(--display); margin-bottom: 6px; transition: color .2s; }
+.three a span:not(.num) { display: block; font-size: 16px; color: var(--muted); }
+@media (min-width: 900px) { .three ol { gap: 48px; } .three a { padding: 22px 0 6px; } }
+
+/* sections */
+section h2 { font: 800 clamp(34px, 4.4vw, 52px)/1.02 var(--display); letter-spacing: -.03em; margin-bottom: 16px; }
+section h2 .n { font: 800 12px var(--body); letter-spacing: .22em; color: var(--label); margin-bottom: 12px; }
+section p { font-size: 18px; }
+.note { font-size: 16px; }
+.sub { font: 800 24px/1.2 var(--display); letter-spacing: -.01em; margin: 40px 0 10px; }
+.btn.accent { background: var(--block); color: var(--blockFg); font: 800 15px var(--body); letter-spacing: .12em; text-transform: uppercase; padding: 18px 26px; }
+.btn.accent:hover { background: var(--block); opacity: .9; }
+.btn.light { background: var(--ctaBg); color: var(--ctaFg); font: 800 15px var(--body); letter-spacing: .14em; text-transform: uppercase; padding: 18px 26px; }
+.btn.ghost { border: 1.5px solid var(--fg); }
+
+/* sites as index rows */
+.sites { display: block; border-bottom: 1px solid var(--rule); margin-top: 18px; }
+.site { display: grid; grid-template-columns: 1fr auto auto; gap: 4px 16px; align-items: baseline; background: none; color: var(--fg); border: 0; border-top: 1px solid var(--rule); border-radius: 0; padding: 16px 0; min-height: 0; box-shadow: none; transform: none; }
+.sites .site, .sites .site.buy { background: none; }
+.sites .site:hover, .sites .site.buy:hover { background: none; color: var(--accent); box-shadow: none; transform: none; }
+.site b { font: 800 24px/1.15 var(--display); letter-spacing: -.01em; }
+.site span { grid-column: 2; grid-row: 1; font: 500 15px var(--body); color: var(--muted); text-align: right; }
+.site i { grid-column: 3; grid-row: 1; font-size: 18px; color: var(--accent); }
+.site:hover i { transform: translate(2px, -2px); }
+.site.buy i { color: var(--label); }
+
+/* boxes become square blocks */
+.refresh { background: none; color: var(--fg); border: 1.5px solid var(--rule); border-radius: 0; padding: 14px 18px; }
+.phone-note, .invite { background: var(--block); color: var(--blockFg); border-radius: 0; box-shadow: none; }
+.phone-note b, .phone-note p, .phone-note summary, .phone-note .fine, .invite b, .invite p { color: var(--blockFg); }
+.phone-note .pn-send, .invite .inv-go, .phone-note .btn[type=submit] { background: var(--blockBtn); color: var(--blockBtnFg); text-transform: uppercase; letter-spacing: .12em; font-size: 14px; }
+.phone-note .pn-more { border-top-color: rgba(255,255,255,.3); }
+.phone-note input { border-radius: 0; border-color: #fff; }
+.phone-note input:focus-visible, .phone-note .pn-send:focus-visible { outline-color: #fff; }
+.inv-pill { background: var(--blockBtn); color: var(--blockBtnFg); border-radius: 0; text-transform: uppercase; letter-spacing: .14em; font-size: 11px; }
+.idea-form textarea, .idea-row input { border-radius: 0; border-width: 1.5px; }
+.idea-go { background: var(--ctaBg); color: var(--ctaFg); box-shadow: none; text-transform: uppercase; letter-spacing: .14em; }
+details { border-top-color: var(--rule); }
+details:last-child { border-bottom-color: var(--rule); }
+summary { font: 800 19px var(--display); }
+footer { border-top: 1.5px solid var(--rule); padding-top: 16px; }
+
+/* phones */
+@media (max-width: 700px) {
+  .wrap { padding: 18px 20px 56px; gap: 44px; }
+  .mast .kicker { font-size: 10.5px; letter-spacing: .18em; }
+  .mast .kicker .k1, .mast .kicker .k2 { display: none; }
+  .mast h1 { font-size: calc((100vw - 40px) / 6.3); line-height: .88; white-space: normal; margin-top: 22px; }
+  .mast h1 em { display: block; }
+  .hero { margin-top: 20px; padding-top: 18px; }
+  .mast .lede { font-size: 22px; line-height: 1.25; }
+  .cta { margin-top: 20px; gap: 14px 20px; }
+  .cta-go { width: 100%; justify-content: center; font-size: 14px; padding: 18px 16px; }
+  .cta .btn.cta-sample { width: auto; padding: 0 0 2px; font-size: 15px; }
+  .mast .blurb.short { font-size: 16px; margin-top: 20px; }
+  .mast .pills { margin-top: 16px; }
+  .mast .pills li, .mast .pills li.p1, .mast .pills li.p2, .mast .pills li.p3 { font-size: 13px; letter-spacing: .08em; padding: 9px 0; }
+  .three-h { font-size: 11px; }
+  .three a { display: grid; grid-template-columns: 56px 1fr; column-gap: 12px; padding: 16px 0; border-top: 1px solid var(--line); }
+  .three li:first-child a { border-top: 0; }
+  .three li .num, .three li:nth-child(n) .num { grid-row: 1 / span 2; font-size: 40px; margin: 0; }
+  .three b { font-size: 18px; margin-bottom: 2px; }
+  .three a span:not(.num) { font-size: 14px; line-height: 1.4; }
+  section h2 { font-size: 34px; }
+  section p { font-size: 17px; }
+  .site { grid-template-columns: 1fr auto; padding: 14px 0; }
+  .site b { font-size: 20px; }
+  .site span { grid-column: 1; grid-row: 2; text-align: left; font-size: 14px; }
+  .site i { grid-column: 2; grid-row: 1 / span 2; align-self: center; }
+  .btn.accent, .btn.light { width: 100%; justify-content: center; }
+}
+
+/* synced rows turn solid with a check */
+.sites .site.done { background: var(--done); color: var(--doneFg); margin: 0 -16px; padding-left: 16px; padding-right: 16px; border-top-color: var(--doneLine); }
+.sites .site.buy.done { background: var(--doneBuy); }
+.sites .site.done:hover, .sites .site.buy.done:hover { color: var(--doneFg); opacity: .92; }
+.sites .site.done span, .sites .site.done i { color: var(--doneFg); font-weight: 700; }
+.sites .site.done i svg { width: 20px; height: 20px; display: block; transform: translateY(3px); }
+.sites .site.done:hover i { transform: none; }
+.sites .site.done + .site:not(.done) { border-top-color: var(--rule); }
+
+/* step 2: saved lists and purchases side by side */
+.lists { display: grid; gap: 36px; margin-top: 22px; }
+@media (min-width: 900px) { .lists { grid-template-columns: 1fr 1fr; gap: 40px; } }
+.lists .sub { margin: 0; display: flex; align-items: baseline; gap: 10px; }
+.lists .sub .opt { font: 800 11px var(--body); letter-spacing: .18em; text-transform: uppercase; color: var(--label); }
+.lists .list-note { font-size: 15px; color: var(--muted); margin: 4px 0 0; }
+.lists .sites { margin-top: 12px; }
+.lists .site { grid-template-columns: 1fr auto; padding: 12px 0; }
+.lists .site b { font-size: 20px; }
+.lists .site span { grid-column: 1; grid-row: 2; text-align: left; font-size: 14px; }
+.lists .site i { grid-column: 2; grid-row: 1 / span 2; align-self: center; }
+.lists .sites .site.done { padding-left: 14px; padding-right: 14px; margin: 0 -14px; }
+
+.sync-status { margin: 18px 0 0; font: 800 15px/1.45 var(--body); color: var(--label); }
+.sync-status a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+
+/* step 1 demo: drag to the bar, open a list, click the bookmark. 14s loop, CSS only */
+.demo { margin: 22px 0 18px; max-width: 560px; }
+.demo figcaption { margin-top: 10px; font: 800 12px var(--body); letter-spacing: .16em; text-transform: uppercase; color: var(--label); }
+.dm { position: relative; aspect-ratio: 16 / 10.5; border: 1.5px solid var(--rule); background: var(--bg); overflow: hidden; font-family: var(--body); color: var(--fg); container-type: inline-size; }
+.dm-addr { position: absolute; left: 0; right: 0; top: 0; height: 11%; background: var(--dmChrome); display: flex; align-items: center; padding: 0 3.5%; }
+.dm-addr span { position: absolute; left: 3.5%; right: 3.5%; top: 22%; bottom: 22%; display: flex; align-items: center; padding: 0 2.5%; background: var(--bg); font-size: 2.5cqi; color: var(--muted); }
+.dm-u2 { opacity: 0; }
+.dm-bar { position: absolute; left: 0; right: 0; top: 11%; height: 9%; background: var(--dmChrome); border-bottom: 1px solid var(--line); }
+.dm-chip { position: absolute; left: 3.5%; top: 18%; bottom: 18%; display: flex; align-items: center; padding: 0 2%; font: 700 2.3cqi var(--body); color: var(--fg); border: 1px solid var(--line); background: var(--bg); opacity: 0; }
+.dm-s { position: absolute; left: 6%; right: 6%; top: 26%; bottom: 4%; display: flex; flex-direction: column; align-items: flex-start; gap: 2.2cqi; opacity: 0; }
+.dm-s i { font: 800 1.9cqi var(--body); font-style: normal; letter-spacing: .2em; text-transform: uppercase; color: var(--label); }
+.dm-s b { font: 800 5cqi/1 var(--display); letter-spacing: -.02em; }
+.dm-s1 { opacity: 1; }
+.dm-btn, .dm-ghost { font: 800 2.4cqi var(--body); letter-spacing: .12em; text-transform: uppercase; background: var(--block); color: var(--blockFg); padding: 2.2cqi 3.4cqi; white-space: nowrap; }
+.dm-s2 { gap: 0; }
+.dm-s2 b { margin: 1.4cqi 0 2.4cqi; }
+.dm-row { width: 100%; display: flex; justify-content: space-between; font: 800 3cqi var(--display); padding: 1.7cqi 0; border-top: 1px solid var(--rule); }
+.dm-row em { font-style: normal; color: var(--accent); }
+.dm-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 2cqi; width: 100%; }
+.dm-grid u { aspect-ratio: 3 / 4; background: var(--dmTile); }
+.dm-shade { position: absolute; inset: 0; background: rgba(12,6,22,.45); opacity: 0; }
+.dm-box { position: absolute; left: 50%; top: 58%; width: 54%; transform: translate(-50%, -50%); background: #3B1478; color: #fff; padding: 3.4cqi; display: flex; flex-direction: column; gap: 1.6cqi; opacity: 0; }
+.dm-box i { font: 800 1.8cqi var(--body); font-style: normal; letter-spacing: .2em; text-transform: uppercase; }
+.dm-box b { font: 800 3.4cqi var(--body); grid-area: 1 / 1; }
+.dm-msgs { display: grid; } .dm-bb { opacity: 0; }
+.dm-prog { height: .9cqi; background: rgba(255,255,255,.2); position: relative; overflow: hidden; }
+.dm-prog span { position: absolute; inset: 0 auto 0 0; width: 0; background: #8EA4FF; }
+.dm-ghost { position: absolute; left: 0; top: 0; opacity: 0; transform-origin: 0 0; box-shadow: 0 8px 24px rgba(0,0,0,.25); }
+.dm-ring { position: absolute; width: 10cqi; height: 10cqi; margin: -5cqi 0 0 -5cqi; border: 3px solid var(--accent); border-radius: 50%; background: radial-gradient(circle, var(--accent) 0 16%, transparent 17%); opacity: 0; }
+.dm-ring0 { left: 24%; top: 49%; }
+.dm-tag { position: absolute; font: 800 2.1cqi var(--body); letter-spacing: .14em; text-transform: uppercase; background: var(--fg); color: var(--bg); padding: .9cqi 1.6cqi; opacity: 0; white-space: nowrap; }
+.dm-tag0 { left: 44%; top: 46%; } .dm-tag1 { left: 50%; top: 41%; } .dm-tag2 { left: 30%; top: 12.5%; }
+.dm-ring1 { left: 28%; top: 45.5%; } .dm-ring2 { left: 14%; top: 15.5%; }
+.dm-cur { position: absolute; width: 4.4cqi; height: 4.4cqi; left: 72%; top: 86%; filter: drop-shadow(0 2px 3px rgba(0,0,0,.25)); }
+@supports not (width: 1cqi) { .dm { font-size: 12px; } }
+@media (prefers-reduced-motion: no-preference) {
+  .dm-cur { animation: dmCur 14s infinite; }
+  .dm-ghost { animation: dmGhost 14s infinite; }
+  .dm-chip { animation: dmChip 14s infinite; }
+  .dm-s1 { animation: dmS1 14s infinite; }
+  .dm-s2 { animation: dmS2 14s infinite; }
+  .dm-s3 { animation: dmS3 14s infinite; }
+  .dm-u1 { animation: dmU1 14s infinite; } .dm-u2 { animation: dmU2 14s infinite; }
+  .dm-row.r1 { animation: dmRow 14s infinite; }
+  .dm-ring0 { animation: dmRing0 14s infinite; } .dm-ring1 { animation: dmRing1 14s infinite; } .dm-ring2 { animation: dmRing2 14s infinite; }
+  .dm-tag0 { animation: dmTag0 14s infinite; } .dm-tag1 { animation: dmTag1 14s infinite; } .dm-tag2 { animation: dmTag2 14s infinite; }
+  .dm-shade, .dm-box { animation: dmBox 14s infinite; }
+  .dm-prog span { animation: dmProg 14s infinite; }
+  .dm-ba { animation: dmBA 14s infinite; } .dm-bb { animation: dmBB 14s infinite; }
+  .dm-btn { animation: dmBtn 14s infinite; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .dm-s1 { opacity: 0; } .dm-s3, .dm-chip, .dm-shade, .dm-box, .dm-u2 { opacity: 1; } .dm-u1 { opacity: 0; }
+  .dm-ba { opacity: 0; } .dm-bb { opacity: 1; } .dm-prog span { width: 100%; } .dm-cur { left: 14%; top: 17%; }
+}
+@keyframes dmCur {
+  0%, 5% { left: 72%; top: 86%; transform: scale(1); }
+  13% { left: 22%; top: 47%; transform: scale(1); }
+  14.5% { left: 22%; top: 47%; transform: scale(.85); }
+  26% { left: 19%; top: 15%; transform: scale(.85); }
+  27.5%, 34% { left: 19%; top: 15%; transform: scale(1); }
+  43% { left: 27%; top: 43%; transform: scale(1); }
+  44% { left: 27%; top: 43%; transform: scale(.85); }
+  45.5%, 48% { left: 27%; top: 43%; transform: scale(1); }
+  57% { left: 13%; top: 14.5%; transform: scale(1); }
+  58% { left: 13%; top: 14.5%; transform: scale(.85); }
+  59.5% { left: 13%; top: 14.5%; transform: scale(1); }
+  70%, 100% { left: 78%; top: 84%; transform: scale(1); }
+}
+@keyframes dmGhost {
+  0%, 14.4% { opacity: 0; left: 6%; top: 43%; transform: none; }
+  15% { opacity: 1; left: 6%; top: 43%; transform: rotate(-3deg); }
+  26% { opacity: 1; left: 3.5%; top: 12%; transform: rotate(-2deg) scale(.75); }
+  27.5%, 100% { opacity: 0; left: 3.5%; top: 12%; transform: scale(.7); }
+}
+@keyframes dmBtn { 0%, 14.4% { opacity: 1; } 15%, 26% { opacity: .35; } 27.5%, 100% { opacity: 1; } }
+@keyframes dmChip { 0%, 26.5% { opacity: 0; color: var(--fg); background: var(--bg); } 27.5%, 93% { opacity: 1; } 57.5% { background: var(--bg); color: var(--fg); } 58% { background: var(--accent); color: var(--bg); } 59.5% { background: var(--bg); color: var(--fg); } 97%, 100% { opacity: 0; } }
+@keyframes dmS1 { 0%, 33% { opacity: 1; } 35%, 95% { opacity: 0; } 98%, 100% { opacity: 1; } }
+@keyframes dmS2 { 0%, 33% { opacity: 0; } 35%, 47% { opacity: 1; } 47.6%, 100% { opacity: 0; } }
+@keyframes dmS3 { 0%, 47% { opacity: 0; } 47.6%, 93% { opacity: 1; } 96%, 100% { opacity: 0; } }
+@keyframes dmU1 { 0%, 47% { opacity: 1; } 47.6%, 94% { opacity: 0; } 96%, 100% { opacity: 1; } }
+@keyframes dmU2 { 0%, 47% { opacity: 0; } 47.6%, 94% { opacity: 1; } 96%, 100% { opacity: 0; } }
+@keyframes dmRow { 0%, 43.5% { color: var(--fg); background: transparent; } 44%, 47% { color: var(--accent); background: var(--dmTile); } 48%, 100% { color: var(--fg); background: transparent; } }
+@keyframes dmRing0 { 0%, 13.5% { opacity: 0; transform: scale(.4); } 14% { opacity: 1; transform: scale(.4); } 17.5%, 100% { opacity: 0; transform: scale(1.5); } }
+@keyframes dmRing1 { 0%, 43.5% { opacity: 0; transform: scale(.4); } 44% { opacity: 1; transform: scale(.4); } 47%, 100% { opacity: 0; transform: scale(1.6); } }
+@keyframes dmRing2 { 0%, 57.5% { opacity: 0; transform: scale(.4); } 58% { opacity: 1; transform: scale(.4); } 62%, 100% { opacity: 0; transform: scale(1.6); } }
+@keyframes dmTag0 { 0%, 14% { opacity: 0; transform: translateY(1cqi); } 15.5%, 25% { opacity: 1; transform: none; } 27%, 100% { opacity: 0; } }
+@keyframes dmTag1 { 0%, 43.5% { opacity: 0; transform: translateY(1cqi); } 44.5%, 46.5% { opacity: 1; transform: none; } 47%, 100% { opacity: 0; } }
+@keyframes dmTag2 { 0%, 57.5% { opacity: 0; transform: translateY(1cqi); } 58.5%, 61.5% { opacity: 1; transform: none; } 62.5%, 100% { opacity: 0; } }
+@keyframes dmBox { 0%, 61.5% { opacity: 0; } 62.5%, 93% { opacity: 1; } 96%, 100% { opacity: 0; } }
+@keyframes dmProg { 0%, 62% { width: 0; } 71%, 100% { width: 100%; } }
+@keyframes dmBA { 0%, 70.5% { opacity: 1; } 71%, 100% { opacity: 0; } }
+@keyframes dmBB { 0%, 70.5% { opacity: 0; } 71%, 100% { opacity: 1; } }
+
+/* step 1: words and button on the left, the demo on the right */
+.s1-grid { display: grid; gap: 28px; }
+.s1-text .row { margin-top: 18px; }
+.s1-text .note { margin-top: 14px; }
+.s1-text details { margin-top: 18px; }
+.s1-grid .demo { margin: 0; }
+@media (min-width: 900px) { .s1-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 40px; align-items: start; } .s1-text p:first-child { font-size: 18px; } }
+
+/* skip a site, and the open-a-site tip */
+.site-row { position: relative; }
+.lists .site-row .site.skipped span:not(.sr) { padding-right: 96px; }
+.site-row .skip { position: absolute; right: 30px; bottom: 15px; background: none; border: 0; border-bottom: 1px solid currentColor; padding: 0 0 1px; font: 800 11px var(--body); letter-spacing: .14em; text-transform: uppercase; color: var(--muted); cursor: pointer; }
+.site-row .skip:hover { color: var(--accent); }
+.site-row .skip[hidden] { display: none; }
+.sites .site.skipped b, .sites .site.skipped span, .sites .site.skipped i { color: var(--muted); opacity: .6; }
+.sites .site.skipped b { text-decoration: line-through; text-decoration-thickness: 1.5px; }
+.tip { border: 0; border-radius: 0; padding: 30px 30px 24px; width: min(460px, calc(100vw - 32px)); background: #3B1478; color: #fff; box-shadow: 0 24px 70px rgba(0,0,0,.4); }
+.tip::backdrop { background: rgba(12,6,22,.5); }
+.tip .tip-k { margin: 0 0 8px; font: 800 12px var(--body); letter-spacing: .2em; text-transform: uppercase; color: #B9A6FF; }
+.tip h3 { margin: 0 0 10px; font: 800 28px/1.1 var(--display); letter-spacing: -.02em; }
+.tip p { margin: 0 0 14px; font-size: 16px; color: #fff; }
+.tip-bar { background: rgba(255,255,255,.12); padding: 9px 12px; margin: 4px 0 18px; }
+.tip-bar span { display: inline-block; background: #fff; color: #150B22; font: 700 13px var(--body); padding: 5px 10px; box-shadow: 0 0 0 3px #8EA4FF; animation: tipPulse 1.6s infinite; }
+@keyframes tipPulse { 0%, 100% { box-shadow: 0 0 0 3px #8EA4FF; } 50% { box-shadow: 0 0 0 7px rgba(142,164,255,.35); } }
+@media (prefers-reduced-motion: reduce) { .tip-bar span { animation: none; } }
+.tip-btns { display: flex; flex-direction: column; gap: 8px; }
+.tip .tip-go { background: #fff; color: #3B1478; justify-content: center; font: 800 14px var(--body); letter-spacing: .1em; text-transform: uppercase; padding: 15px 16px; }
+.tip .tip-skip, .tip .tip-x { background: transparent; color: #fff; border: 1px solid rgba(255,255,255,.55); justify-content: center; font: 700 14px var(--body); padding: 11px 14px; }
+.tip .tip-x { border: 0; text-decoration: underline; text-underline-offset: 3px; padding: 6px; }
+.tip .tip-skip[hidden] { display: none; }
+.tip .tip-fine { margin: 16px 0 6px; font-size: 14px; color: #E9E4F5; }
+.tip .tip-fine a { color: #fff; }
+.tip-off { display: flex; align-items: center; gap: 8px; font-size: 14px; color: #E9E4F5; cursor: pointer; }
+.tip-off input { width: 16px; height: 16px; accent-color: #8EA4FF; }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <header class="mast">
+    <div class="kicker"><span class="k1">Taste Report</span><span><span class="k2">Issue 2026 · </span>Your year in secondhand shopping</span></div>
+    <h1>Taste Report <em>2026</em></h1>
+    <div class="hero">
+    <div class="hero-main">
+    <p class="lede"><span class="long">Ever wondered which designer you can't stop saving? How much your dream closet would actually cost? Or which decade your taste secretly lives in?</span><span class="short">Which designer can't you stop saving? What would your dream closet cost? Which decade is your taste from?</span></p>
+    <div class="cta">
+      <a class="btn cta-go" href="#start">Make my Taste Report</a>
+      <a class="btn ghost cta-sample" href="report.html">See a sample report</a>
+    </div>
+    </div>
+    <div class="hero-act">
+    <p class="blurb short">Wrapped but for everything you’ve saved on resale sites. Then see how your style matches a friend’s.</p>
+    <p class="blurb long">Wrapped but for everything you've saved on resale sites. Get your top brands, your dream closet total, your shopper club and your Closet Era. Then compare styles with a friend and see your style twin score.</p>
+    <ul class="pills" aria-label="Good to know"><li class="p1"><svg class="hrt" viewBox="0 0 32 29" aria-hidden="true"><path d="M16 29S0 19.4 0 8.8C0 3.6 4 0 8.6 0c3.2 0 5.8 1.8 7.4 4.3C17.6 1.8 20.2 0 23.4 0 28 0 32 3.6 32 8.8 32 19.4 16 29 16 29z"/></svg>Stays on your device</li><li class="p2"><svg class="hrt" viewBox="0 0 32 29" aria-hidden="true"><path d="M16 29S0 19.4 0 8.8C0 3.6 4 0 8.6 0c3.2 0 5.8 1.8 7.4 4.3C17.6 1.8 20.2 0 23.4 0 28 0 32 3.6 32 8.8 32 19.4 16 29 16 29z"/></svg><span class="long">Never reads your password or payment info</span><span class="short">Never reads passwords or payment info</span></li><li class="p3"><svg class="hrt" viewBox="0 0 32 29" aria-hidden="true"><path d="M16 29S0 19.4 0 8.8C0 3.6 4 0 8.6 0c3.2 0 5.8 1.8 7.4 4.3C17.6 1.8 20.2 0 23.4 0 28 0 32 3.6 32 8.8 32 19.4 16 29 16 29z"/></svg>Free, no account needed</li></ul>
+    </div>
+    </div>
+  </header>
+
+  <aside class="invite" id="invite" hidden aria-labelledby="inv-h">
+    <span class="inv-pill"><svg class="hrt" viewBox="0 0 32 29" aria-hidden="true"><path d="M16 29S0 19.4 0 8.8C0 3.6 4 0 8.6 0c3.2 0 5.8 1.8 7.4 4.3C17.6 1.8 20.2 0 23.4 0 28 0 32 3.6 32 8.8 32 19.4 16 29 16 29z"/></svg> An invite</span>
+    <b id="inv-h">A friend wants to compare closets</b>
+    <p>Make your Taste Report and see your style twin score, the brands you share and the one you’d fight over.</p>
+    <a class="btn inv-go" id="invGo" href="#start">Make mine to compare</a>
+    <p class="fine">Free. Takes 3 steps on a computer. Their report stays private. You only see the match.</p>
+  </aside>
+
+  <aside class="phone-note" aria-labelledby="pn-h">
+    <b id="pn-h">On your phone? Make it on a computer.</b>
+    <p>Syncing works in a desktop browser and setup takes less than 30 seconds. Send yourself the link for later:</p>
+    <button class="btn pn-send" id="pnSend" type="button">Send the link to my computer</button>
+    <p class="pn-how" id="pnHow">Pick AirDrop, Messages or Notes. Or on your laptop, just type <strong>__SITE_HOST__</strong></p>
+    <details class="pn-more"><summary>Rather get it by email?</summary>
+      <form action="https://tasteisacoreskill.substack.com/api/v1/free?nojs=true" method="post" target="_blank" rel="noopener">
+        <label class="sr" for="pnEmail">Your email</label>
+        <input id="pnEmail" type="email" name="email" required maxlength="120" autocomplete="email" inputmode="email" placeholder="you@email.com">
+        <button class="btn" type="submit">Email me the link</button>
+      </form>
+      <p class="fine">This also subscribes you to my Substack, taste is a core skill. Unsubscribe anytime.</p>
+    </details>
+  </aside>
+
+  <nav class="three" aria-label="How it works in 3 steps">
+    <div class="three-h">How it works. Just 3 steps.</div>
+    <ol>
+      <li><a href="#start"><span class="num">01</span><b>Add the sync button</b><span>Your saves live on each site. This button brings them over.</span></a></li>
+      <li><a href="#sync"><span class="num">02</span><b>Sync your saves</b><span>Open each site's saved list and click the button. Saved more? Click it again.</span></a></li>
+      <li><a href="#watch"><span class="num">03</span><b>Create your report</b><span>Share it to your Story and compare styles with a friend.</span></a></li>
+    </ol>
+  </nav>
+
+  <section id="start" aria-labelledby="s1">
+    <h2 id="s1"><span class="n">Step 1 of 3</span>Add the sync button</h2>
+    <div class="s1-grid">
+      <div class="s1-text">
+        <p>Shopping sites keep your saves to themselves, so this button goes with you to read them. Drag it to your bookmarks bar. You only do this once.</p>
+        <div class="row">
+          <a class="btn accent" id="bm" href="#" draggable="true" title="Drag me to your bookmarks bar">Sync Taste Report</a>
+        </div>
+        <p class="msg" id="bmMsg"></p>
+        <p class="note">No bookmarks bar? Press Cmd+Shift+B on a Mac or Ctrl+Shift+B on Windows.</p>
+        <details>
+          <summary>Dragging didn't work?</summary>
+          <ol>
+            <li>Click Copy button code below.</li>
+            <li>Right-click your bookmarks bar and choose Add page.</li>
+            <li>Name it Sync Taste Report and paste the code into the URL box.</li>
+          </ol>
+          <div class="row" style="margin-top:12px"><button class="btn ghost" id="copyCode">Copy button code</button></div>
+        </details>
+      </div>
+        <figure class="demo" role="img" aria-label="How it works: drag the Sync Taste Report button to your bookmarks bar, open a saved list like TheRealReal Obsessions, then click the bookmark. Your saves get added to your report.">
+          <div class="dm" aria-hidden="true">
+            <div class="dm-addr"><span class="dm-u1">tastereport.pages.dev</span><span class="dm-u2">therealreal.com/obsessions</span></div>
+            <div class="dm-bar"><span class="dm-chip">Sync Taste Report</span></div>
+            <div class="dm-s dm-s1"><i>Step 1 of 3</i><b>Add the sync button</b><span class="dm-btn">Sync Taste Report</span></div>
+            <div class="dm-s dm-s2"><i>Step 2 of 3</i><b>Sync your saves</b><span class="dm-row r1">TheRealReal Obsessions<em>&#8599;</em></span><span class="dm-row">Vestiaire Favorites<em>&#8599;</em></span><span class="dm-row">eBay Watchlist<em>&#8599;</em></span></div>
+            <div class="dm-s dm-s3"><b>My Obsessions</b><span class="dm-grid"><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u></span></div>
+            <div class="dm-shade"></div>
+            <div class="dm-box"><i>Taste Report sync</i><span class="dm-msgs"><b class="dm-ba">Reading your saves…</b><b class="dm-bb">Added to your report &#10003;</b></span><span class="dm-prog"><span></span></span></div>
+            <span class="dm-ghost">Sync Taste Report</span>
+            <span class="dm-ring dm-ring0"></span><span class="dm-ring dm-ring1"></span><span class="dm-ring dm-ring2"></span>
+        <span class="dm-tag dm-tag0">Drag up &#8593;</span><span class="dm-tag dm-tag1">Click</span><span class="dm-tag dm-tag2">Click</span>
+            <svg class="dm-cur" viewBox="0 0 24 24"><path d="M5 2.5v17.2l4.6-4.4 3 6.6 3-1.3-3-6.5h6.4z" fill="#111" stroke="#fff" stroke-width="1.4" stroke-linejoin="round"/></svg>
+          </div>
+          <figcaption>Drag it up once. Then open a saved list and click it.</figcaption>
+        </figure>
+    </div>
+  </section>
+
+  <section id="sync" aria-labelledby="s2">
+    <h2 id="s2"><span class="n">Step 2 of 3</span>Sync your saves</h2>
+    <p>Click a site below. When it opens, click your Sync Taste Report bookmark. Your report pops up and fills in on its own.</p>
+    <p class="note">Saved more since? Click the bookmark on that list again anytime. New saves get added to your report.</p>
+    <p class="sync-status" id="syncStatus" role="status" hidden></p>
+    <div class="lists">
+      <div class="list">
+        <h3 class="sub">Saved lists</h3>
+        <p class="list-note">Your likes, favorites and watchlists.</p>
+        <div class="sites">
+          <div class="site-row"><a data-src="TheRealReal" data-kind="saves" class="site" href="https://www.therealreal.com/obsessions" target="_blank" rel="noopener"><b>TheRealReal Obsessions</b><span>Reads every page on its own</span><i aria-hidden="true">&#8599;</i><span class="sr">(opens in a new tab)</span></a><button class="skip" type="button" hidden data-src="TheRealReal">Skip</button></div>
+          <div class="site-row"><a data-src="Vestiaire" data-kind="saves" class="site" href="https://us.vestiairecollective.com/" target="_blank" rel="noopener"><b>Vestiaire Favorites</b><span>Click sync and it jumps to your Favorites</span><i aria-hidden="true">&#8599;</i><span class="sr">(opens in a new tab)</span></a><button class="skip" type="button" hidden data-src="Vestiaire">Skip</button></div>
+          <div class="site-row"><a data-src="eBay" data-kind="saves" class="site" href="https://www.ebay.com/mye/myebay/watchlist" target="_blank" rel="noopener"><b>eBay Watchlist</b><span>Big lists take a minute</span><i aria-hidden="true">&#8599;</i><span class="sr">(opens in a new tab)</span></a><button class="skip" type="button" hidden data-src="eBay">Skip</button></div>
+          <div class="site-row"><a data-src="Poshmark" data-kind="saves" class="site" href="https://poshmark.com/likes" target="_blank" rel="noopener"><b>Poshmark Likes</b><span>Scrolls to load them all</span><i aria-hidden="true">&#8599;</i><span class="sr">(opens in a new tab)</span></a><button class="skip" type="button" hidden data-src="Poshmark">Skip</button></div>
+          <div class="site-row"><a data-src="ThredUp" data-kind="saves" class="site" href="https://www.thredup.com/saved/favorites" target="_blank" rel="noopener"><b>ThredUp Favorites</b><span>Log in first</span><i aria-hidden="true">&#8599;</i><span class="sr">(opens in a new tab)</span></a><button class="skip" type="button" hidden data-src="ThredUp">Skip</button></div>
+          <div class="site-row"><a data-src="Locker" data-kind="saves" class="site" href="https://www.wantlocker.com/" target="_blank" rel="noopener"><b>Locker Wants</b><span>Click sync and it jumps to your Wants</span><i aria-hidden="true">&#8599;</i><span class="sr">(opens in a new tab)</span></a><button class="skip" type="button" hidden data-src="Locker">Skip</button></div>
+        </div>
+      </div>
+      <div class="list">
+        <h3 class="sub">Purchases <span class="opt">Optional</span></h3>
+        <p class="list-note">Reads item names, prices and dates only.</p>
+        <div class="sites">
+          <div class="site-row"><a data-src="eBay" data-kind="purchases" class="site buy" href="https://www.ebay.com/mye/myebay/purchase" target="_blank" rel="noopener"><b>eBay Purchases</b><span>Reads this year's orders</span><i aria-hidden="true">&#8599;</i><span class="sr">(opens in a new tab)</span></a><button class="skip" type="button" hidden data-src="eBay" data-kind="purchases">Undo skip</button></div>
+          <div class="site-row"><a data-src="TheRealReal" data-kind="purchases" class="site buy" href="https://www.therealreal.com/account/purchases" target="_blank" rel="noopener"><b>TheRealReal My Purchases</b><span>Counts pieces, prices coming soon</span><i aria-hidden="true">&#8599;</i><span class="sr">(opens in a new tab)</span></a><button class="skip" type="button" hidden data-src="TheRealReal" data-kind="purchases">Undo skip</button></div>
+          <div class="site-row"><a data-src="Poshmark" data-kind="purchases" class="site buy" href="https://poshmark.com/order/purchases" target="_blank" rel="noopener"><b>Poshmark Purchases</b><span>Reads your order list</span><i aria-hidden="true">&#8599;</i><span class="sr">(opens in a new tab)</span></a><button class="skip" type="button" hidden data-src="Poshmark" data-kind="purchases">Undo skip</button></div>
+          <div class="site-row"><a data-src="ThredUp" data-kind="purchases" class="site buy" href="https://www.thredup.com/my/orders?filter=2026" target="_blank" rel="noopener"><b>ThredUp Orders</b><span>Shows this year’s orders</span><i aria-hidden="true">&#8599;</i><span class="sr">(opens in a new tab)</span></a><button class="skip" type="button" hidden data-src="ThredUp" data-kind="purchases">Undo skip</button></div>
+          <div class="site-row"><a data-src="Vestiaire" data-kind="purchases" class="site buy" href="https://us.vestiairecollective.com/my-account/orders-sales/?section=1" target="_blank" rel="noopener"><b>Vestiaire Orders</b><span>Reads your order list</span><i aria-hidden="true">&#8599;</i><span class="sr">(opens in a new tab)</span></a><button class="skip" type="button" hidden data-src="Vestiaire" data-kind="purchases">Undo skip</button></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="watch" aria-labelledby="s3">
+    <h2 id="s3"><span class="n">Step 3 of 3</span>Create your report</h2>
+    <p>Your report builds as you sync. On the last card, share it to your Story, save a link to it or invite a friend to compare styles.</p>
+    <p class="refresh"><b>To refresh it later:</b> come back to your saved lists and click the bookmark again. New saves get added and your report updates.</p>
+    <div class="row"><a class="btn light" href="report.html">Open my Taste Report</a></div>
+  </section>
+
+  <section id="ideas" class="ideas" aria-labelledby="s4" data-url="__SUGGEST_URL__">
+    <h2 id="s4"><span class="n">Suggestions</span>Got an idea?</h2>
+    <p>Tell me what to add next: a site, a card, a stat you wish you could see. No links, please.</p>
+    <form id="ideaForm" class="idea-form" novalidate>
+      <label class="sr" for="ideaText">Your suggestion</label>
+      <textarea id="ideaText" name="suggestion" required minlength="3" maxlength="1000" placeholder="I wish Taste Report showed…"></textarea>
+      <div class="idea-row">
+        <label class="sr" for="ideaEmail">Your email (optional)</label>
+        <input id="ideaEmail" name="email" type="email" maxlength="120" autocomplete="email" placeholder="Email, if you want a reply (optional)">
+        <button class="btn idea-go" type="submit">Send</button>
+      </div>
+      <div class="hp" aria-hidden="true"><label for="ideaSite">Leave this empty</label><input id="ideaSite" name="website" tabindex="-1" autocomplete="off"></div>
+      <p class="msg" id="ideaMsg" role="status"></p>
+    </form>
+  </section>
+
+  <section aria-labelledby="faq">
+    <h2 id="faq">Frequently asked questions</h2>
+    <details><summary>How do I update my report?</summary><p>Open your saved lists again and click the Sync Taste Report bookmark on each one. New saves are added on top of what you already synced. If you’re on a different computer, open the link you emailed yourself, or sync again there.</p></details>
+    <details><summary>Does it see my passwords?</summary><p>No. The button reads the saved items on the page you have open, in your own browser. It never sees your password and never logs in for you.</p></details>
+    <details><summary>Where does my data go?</summary><p>Your saves and purchases never leave your browser on this device. The button never reads your address or payment details. The site counts anonymous taps, like which slides get saved or shared, and never your saves, brands or name. Clear your saves any time from the report's Make mine panel.</p></details>
+    <details><summary>Does it work on my phone?</summary><p>Syncing works best on a laptop in Chrome, Safari or Edge, where bookmarks bars are easy. Once synced, your report works anywhere you open it on that device.</p></details>
+    <details><summary>What is Closet Era?</summary><p>The average era of everything you saved, from the decade in each listing and the eras certain labels are known for. A closet full of 90s Herve Leger and 70s fur-trimmed leather comes out around 1994.</p></details>
+    <details><summary>Why are some months empty?</summary><p>Only Locker records the day you saved something. For the other sites, sync again every week or two. Anything new since your last sync gets dated, so your saving spree fills in over time. Everything else counts all six sites from day one.</p></details>
+  </section>
+
+  <footer>Made by <a href="https://www.tiktok.com/@tasteisacoreskill" target="_blank" rel="noopener">@tasteisacoreskill</a>. Not affiliated with any of the sites above.</footer>
+</main>
+
+<dialog class="tip" id="openTip" aria-labelledby="tipH">
+  <p class="tip-k">Next step</p>
+  <h3 id="tipH">Opening <span id="tipName">your list</span></h3>
+  <p>When it loads, click <b>Sync Taste Report</b> in your bookmarks bar. Your report pops up and fills in on its own.</p>
+  <div class="tip-bar" aria-hidden="true"><span>Sync Taste Report</span></div>
+  <div class="tip-btns">
+    <a class="btn tip-go" id="tipGo" href="#" target="_blank" rel="noopener">Open</a>
+    <button class="btn tip-skip" id="tipSkip" type="button">Skip</button>
+    <button class="btn tip-x" id="tipX" type="button">Cancel</button>
+  </div>
+  <p class="tip-fine">No Sync Taste Report in your bookmarks bar? <a href="#start" id="tipStep1">Do Step 1 first</a>.</p>
+  <label class="tip-off"><input type="checkbox" id="tipOff"> Don’t show this again</label>
+</dialog>
+
+<script id="bmsrc" type="text/plain">__BMSRC__</script>
+<script>
+(() => {
+  const SRC = document.getElementById('bmsrc').textContent;
+  const HREF = 'javascript:' + encodeURIComponent(SRC);
+  const inv = document.getElementById('invite'), mh = String(location.hash).match(/^#match=([A-Za-z0-9_.~%-]{10,3000})$/);
+  if (inv && mh) {
+    let f = null;
+    try {
+      // Short (version 2) invite links are plain text: 2~name~year~club~total~looks~brands
+      if (mh[1].startsWith('2~')) { const p = mh[1].split('~'); if (p.length === 7 && p[6]) f = { v: 1, n: decodeURIComponent(p[1].replace(/_/g, ' ')), b: p[6].split('.') }; }
+      else f = JSON.parse(decodeURIComponent(escape(atob(mh[1].replace(/-/g, '+').replace(/_/g, '/')))));
+    } catch (e) {}
+    if (f && f.v === 1 && Array.isArray(f.b) && f.b.length) {
+      try { localStorage.setItem('tastereport.match', mh[1]); } catch (e) {}
+      const nm = String(f.n || '').replace(/[\u0000-\u001f<>"`]/g, '').replace(/\s+/g, ' ').trim().slice(0, 30);
+      if (nm) document.getElementById('inv-h').textContent = nm + ' wants to compare closets';
+      let has = false; try { has = (JSON.parse(localStorage.getItem('tastereport.syncs.v1') || '[]') || []).some(s => s && s.kind !== 'purchases'); } catch (e) {}
+      if (has) { const g = document.getElementById('invGo'); g.textContent = 'See our match'; g.setAttribute('href', 'report.html'); }
+      inv.hidden = false;
+    }
+    try { history.replaceState(null, '', location.pathname); } catch (e) {}
+  }
+  const SITE_ROWS = [...document.querySelectorAll('.site[data-src]')];
+  const svgNS = 'http://www.w3.org/2000/svg';
+  const marks = () => {
+    let all = []; try { all = JSON.parse(localStorage.getItem('tastereport.syncs.v1') || '[]'); } catch (e) {}
+    if (!Array.isArray(all)) all = [];
+    let SKIP = []; try { SKIP = JSON.parse(localStorage.getItem('tastereport.skip') || '[]'); } catch (e) {} if (!Array.isArray(SKIP)) SKIP = [];
+    let SKIPBUY = []; try { SKIPBUY = JSON.parse(localStorage.getItem('tastereport.skipBuy') || '[]'); } catch (e) {} if (!Array.isArray(SKIPBUY)) SKIPBUY = [];
+    SITE_ROWS.forEach(a => {
+      const sub = a.querySelector('span:not(.sr)'), i = a.querySelector('i'), sr = a.querySelector('.sr');
+      if (!sub || !i) return;
+      if (sub.dataset.orig == null) { sub.dataset.orig = sub.textContent; i.dataset.orig = i.textContent; if (sr) sr.dataset.orig = sr.textContent; }
+      const s = all.find(x => x && x.source === a.dataset.src && (x.kind || 'saves') === a.dataset.kind);
+      const skipped = !s && (a.dataset.kind === 'saves' ? SKIP : SKIPBUY).includes(a.dataset.src);
+      a.classList.toggle('done', !!s); a.classList.toggle('skipped', skipped);
+      const sb = a.parentElement && a.parentElement.querySelector('.skip'); if (sb) { sb.hidden = !skipped; sb.textContent = 'Undo skip'; sb.setAttribute('aria-label', (skipped ? 'Undo skip for ' : 'Skip ') + a.dataset.src); }
+      if (s) {
+        const n = Array.isArray(s.items) ? s.items.length : 0, buy = a.dataset.kind === 'purchases';
+        sub.textContent = n.toLocaleString() + (buy ? (n === 1 ? ' order' : ' orders') : (n === 1 ? ' save' : ' saves')) + ' synced';
+        if (!i.querySelector('svg')) { const v = document.createElementNS(svgNS, 'svg'), p = document.createElementNS(svgNS, 'path'); v.setAttribute('viewBox', '0 0 24 24'); v.setAttribute('aria-hidden', 'true'); p.setAttribute('d', 'M4 12.5l5 5L20 6.5'); p.setAttribute('fill', 'none'); p.setAttribute('stroke', 'currentColor'); p.setAttribute('stroke-width', '2.6'); p.setAttribute('stroke-linecap', 'square'); v.appendChild(p); i.textContent = ''; i.appendChild(v); }
+        if (sr) sr.textContent = '(synced, opens in a new tab to sync again)';
+      } else { sub.textContent = skipped ? 'Skipped' : sub.dataset.orig; i.textContent = i.dataset.orig; if (sr) sr.textContent = sr.dataset.orig; }
+    });
+    const st = document.getElementById('syncStatus');
+    if (st) {
+      const saves = SITE_ROWS.filter(a => a.dataset.kind === 'saves'), nDone = saves.filter(a => a.classList.contains('done')).length, nSkip = saves.filter(a => a.classList.contains('skipped')).length;
+      const nBuy = SITE_ROWS.filter(a => a.dataset.kind === 'purchases' && a.classList.contains('done')).length;
+      st.hidden = !nDone && !nBuy && !nSkip; st.textContent = '';
+      const skipTxt = nSkip ? ', ' + nSkip + ' skipped' : '';
+      if (nDone && nDone + nSkip === saves.length) {
+        st.append('All set: ' + nDone + ' synced' + skipTxt + '. ');
+        const go = document.createElement('a'); go.href = 'report.html'; go.textContent = 'Open my Taste Report →'; st.append(go);
+      } else st.textContent = nDone + ' of ' + (saves.length - nSkip) + ' saved lists synced' + skipTxt + (nBuy ? ', plus ' + nBuy + (nBuy === 1 ? ' purchase list' : ' purchase lists') : '') + '. Your report updates as you go.';
+    }
+  };
+  marks();
+  window.addEventListener('storage', e => { if (!e.key || /^tastereport\.(syncs\.v1|skip|skipBuy)$/.test(e.key)) marks(); });
+  const getSkip = () => { let k = []; try { k = JSON.parse(localStorage.getItem('tastereport.skip') || '[]'); } catch (e) {} return Array.isArray(k) ? k : []; };
+  const setSkip = k => { try { localStorage.setItem('tastereport.skip', JSON.stringify(k)); } catch (e) {} };
+  const getSkipK = key => { let k = []; try { k = JSON.parse(localStorage.getItem(key) || '[]'); } catch (e) {} return Array.isArray(k) ? k : []; };
+  document.querySelectorAll('.site-row .skip').forEach(b => b.addEventListener('click', () => { const key = b.dataset.kind === 'purchases' ? 'tastereport.skipBuy' : 'tastereport.skip'; try { localStorage.setItem(key, JSON.stringify(getSkipK(key).filter(x => x !== b.dataset.src))); } catch (e) {} marks(); }));
+  const tip = document.getElementById('openTip');
+  if (tip && tip.showModal) {
+    let tipRow = null;
+    const tipGo = document.getElementById('tipGo'), tipSkip = document.getElementById('tipSkip');
+    SITE_ROWS.forEach(a => a.addEventListener('click', e => {
+      let off = false; try { off = localStorage.getItem('tastereport.tipOff') === '1'; } catch (err) {}
+      if (off || e.metaKey || e.ctrlKey || e.shiftKey) return;
+      e.preventDefault(); tipRow = a;
+      const name = a.querySelector('b').textContent;
+      document.getElementById('tipName').textContent = name;
+      tipGo.href = a.href; tipGo.textContent = 'Open ' + name + ' ↗';
+      tipSkip.hidden = a.classList.contains('done') || a.classList.contains('skipped');
+      tipSkip.textContent = 'Skip, I don’t use ' + a.dataset.src;
+      tip.showModal();
+    }));
+    const close = () => { try { if (document.getElementById('tipOff').checked) localStorage.setItem('tastereport.tipOff', '1'); } catch (e) {} tip.close(); };
+    tipGo.addEventListener('click', () => setTimeout(close, 50));
+    document.getElementById('tipX').addEventListener('click', close);
+    document.getElementById('tipStep1').addEventListener('click', close);
+    tipSkip.addEventListener('click', () => { if (tipRow) { const key = tipRow.dataset.kind === 'purchases' ? 'tastereport.skipBuy' : 'tastereport.skip', k = getSkipK(key); if (!k.includes(tipRow.dataset.src)) { try { localStorage.setItem(key, JSON.stringify(k.concat(tipRow.dataset.src))); } catch (e) {} } marks(); } close(); });
+  }
+
+  window.addEventListener('focus', marks);
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) marks(); });
+  const pnSend = document.getElementById('pnSend');
+  if (pnSend) pnSend.onclick = async () => {
+    const url = 'https://__SITE_HOST__', how = document.getElementById('pnHow');
+    if (navigator.share) { try { await navigator.share({ title: 'Taste Report', text: 'Make my Taste Report on my computer', url }); how.textContent = 'Sent. Open it on your computer when you’re ready.'; return; } catch (e) { if (e && e.name === 'AbortError') return; } }
+    try { await navigator.clipboard.writeText(url); how.textContent = 'Link copied. Paste it into a note or message to yourself.'; } catch (e) { how.textContent = 'On your laptop, type __SITE_HOST__'; }
+  };
+  const ideas = document.getElementById('ideas'), ideaForm = document.getElementById('ideaForm');
+  try { if (!sessionStorage.getItem('tr.v')) { sessionStorage.setItem('tr.v', '1'); const u = ideas && ideas.dataset.url; if (navigator.sendBeacon && /^https:\/\/script\.google\.com\/macros\/s\/[\w-]+\/exec$/.test(u || '')) navigator.sendBeacon(u, new URLSearchParams({ stat: 'visit', slide: 'home' })); } } catch (e) {}
+  if (ideas && ideaForm && /^https:\/\/script\.google\.com\/macros\/s\/[\w-]+\/exec$/.test(ideas.dataset.url)) {
+    ideaForm.onsubmit = async e => {
+      e.preventDefault();
+      const msg = document.getElementById('ideaMsg'), btn = ideaForm.querySelector('.idea-go');
+      const text = document.getElementById('ideaText').value.trim(), email = document.getElementById('ideaEmail').value.trim();
+      if (text.length < 3) { msg.textContent = 'Write a few words first.'; return; }
+      if (/(https?:|ftp:|javascript:|data:|file:|mailto:|www\.|<|>|\[url|&#|%3c)/i.test(text) || /\b[a-z0-9-]+\.(com|net|org|io|co|ly|me|ru|xyz|info|biz|app|link|site|shop|top|club|online|ai|gg|tk|cn|us|uk|to|cc|su|ws|bit)\b/i.test(text)) { msg.textContent = 'Please leave out links and web addresses. Just describe the idea.'; return; }
+      if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { msg.textContent = 'That email looks off. Leave it blank if you like.'; return; }
+      btn.disabled = true; msg.textContent = 'Sending…';
+      const body = new URLSearchParams({ suggestion: text.slice(0, 1000), email: email.slice(0, 120), website: document.getElementById('ideaSite').value, page: 'home' });
+      try { await fetch(ideas.dataset.url, { method: 'POST', mode: 'no-cors', body }); ideaForm.reset(); msg.textContent = 'Got it. Thank you!'; }
+      catch (err) { msg.textContent = 'That didn’t send. Try again in a minute.'; }
+      btn.disabled = false;
+    };
+  } else if (ideas) { ideas.hidden = true; }
+  const bm = document.getElementById('bm');
+  bm.setAttribute('href', HREF);
+  bm.addEventListener('click', e => { e.preventDefault(); document.getElementById('bmMsg').textContent = 'Drag the button to your bookmarks bar. Clicking it here does nothing.'; });
+  document.getElementById('copyCode').onclick = async () => {
+    try { await navigator.clipboard.writeText(HREF); document.getElementById('bmMsg').textContent = 'Copied. Paste it as the bookmark URL.'; }
+    catch (e) { document.getElementById('bmMsg').textContent = 'Copy was blocked. Right-click the blue button and copy the link instead.'; }
+  };
+})();
+</script>
+</body>
+</html>

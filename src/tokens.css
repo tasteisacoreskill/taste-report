@@ -1,0 +1,18 @@
+/* Brand colors and type, shared by the home page and the report. Use these names in new styles. */
+:root {
+  /* Magazine palette */
+  --paper-white: #F3EFE8;
+  --cobalt: #1D2BD6;
+  --periwinkle: #8EA4FF;
+  --closet-red: #A3122B;
+  /* Slide colors */
+  --cherry: #C8102E;
+  --plum-noir: #341A5E;
+  --royal: #1F45C8;
+  --ice: #D7EFFF;
+  --jade: #A8D5BA;
+  --pink: #F7CFDF;
+  /* Type */
+  --display: "Bricolage Grotesque", "Archivo", "Helvetica Neue", Arial, sans-serif;
+  --body: "Archivo", "Helvetica Neue", Arial, sans-serif;
+}

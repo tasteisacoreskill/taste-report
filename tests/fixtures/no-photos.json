@@ -1,0 +1,286 @@
+{
+ "tastereport.syncs.v1": [
+  {
+   "app": "tastereport",
+   "version": 7,
+   "source": "ThredUp",
+   "kind": "saves",
+   "syncedAt": "2026-11-29T18:00:00.000Z",
+   "items": [
+    {
+     "title": "vintage 80s Halston leopard cashmere pleated skirt pearl buttons",
+     "price": "$439.04",
+     "url": "https://www.thredup.com/product/women/fixture/100000",
+     "date": "2026-02-21"
+    },
+    {
+     "title": "90s Diane von Furstenberg ivory suede pleated skirt gold hardware",
+     "price": "$412.71",
+     "url": "https://www.thredup.com/product/women/fixture/100001",
+     "date": "2026-01-03",
+     "sold": true
+    },
+    {
+     "title": "Vince white mohair clutch fringe",
+     "price": "$121.92",
+     "url": "https://www.thredup.com/product/women/fixture/100002",
+     "date": "2026-01-25"
+    },
+    {
+     "title": "90s Ralph Lauren red leather trench coat vintage",
+     "price": "$531.01",
+     "url": "https://www.thredup.com/product/women/fixture/100003",
+     "date": "2026-08-23"
+    },
+    {
+     "title": "vintage 70s Missoni leopard denim shoulder bag quilted",
+     "price": "$790.25",
+     "url": "https://www.thredup.com/product/women/fixture/100004",
+     "date": "2026-09-10"
+    },
+    {
+     "title": "Oleg Cassini light blue mohair evening gown cropped",
+     "price": "$464.32",
+     "url": "https://www.thredup.com/product/women/fixture/100005",
+     "date": "2026-07-26"
+    },
+    {
+     "title": "Y2K Escada black silk turtleneck sweater",
+     "price": "$60.47",
+     "url": "https://www.thredup.com/product/women/fixture/100006",
+     "date": "2026-06-21"
+    },
+    {
+     "title": "Herve Leger pink satin trench coat vintage",
+     "price": "$283.75",
+     "url": "https://www.thredup.com/product/women/fixture/100007",
+     "date": "2026-06-04"
+    },
+    {
+     "title": "Marvin Richards red denim tank top fringe",
+     "price": "$398.74",
+     "url": "https://www.thredup.com/product/women/fixture/100008",
+     "date": "2026-06-15"
+    },
+    {
+     "title": "Y2K Chanel black suede tote bag",
+     "price": "$588.68",
+     "url": "https://www.thredup.com/product/women/fixture/100009",
+     "date": "2026-01-15"
+    },
+    {
+     "title": "60s mod Escada silver shearling knee-high boots gold hardware",
+     "price": "$586.40",
+     "url": "https://www.thredup.com/product/women/fixture/100010",
+     "date": "2026-04-26"
+    },
+    {
+     "title": "Missoni chocolate brown linen tote bag beaded",
+     "price": "$256.43",
+     "url": "https://www.thredup.com/product/women/fixture/100011",
+     "date": "2026-09-14"
+    },
+    {
+     "title": "vintage 80s Tory Burch red velvet tote bag cropped",
+     "price": "$425.57",
+     "url": "https://www.thredup.com/product/women/fixture/100012",
+     "date": "2026-07-10"
+    },
+    {
+     "title": "60s mod Prada leopard silk tank top belted",
+     "price": "$479.36",
+     "url": "https://www.thredup.com/product/women/fixture/100013",
+     "date": "2026-05-27"
+    },
+    {
+     "title": "vintage 70s Escada black silk wide leg pants vintage",
+     "price": "$307.44",
+     "url": "https://www.thredup.com/product/women/fixture/100014",
+     "date": "2026-09-26"
+    },
+    {
+     "title": "Oleg Cassini burgundy linen tote bag monogram",
+     "price": "$512.37",
+     "url": "https://www.thredup.com/product/women/fixture/100015",
+     "date": "2026-10-26"
+    },
+    {
+     "title": "vintage 80s Jimmy Choo pink mohair evening gown pearl buttons",
+     "price": "$204.78",
+     "url": "https://www.thredup.com/product/women/fixture/100016",
+     "date": "2026-05-19"
+    },
+    {
+     "title": "Ann Taylor ivory mohair slip dress",
+     "price": "$860.06",
+     "url": "https://www.thredup.com/product/women/fixture/100017",
+     "date": "2026-03-04"
+    },
+    {
+     "title": "Gucci chocolate brown shearling ballet flats mini",
+     "price": "$292.49",
+     "url": "https://www.thredup.com/product/women/fixture/100018",
+     "date": "2026-10-27"
+    },
+    {
+     "title": "Prada camel wool loafers",
+     "price": "$379.30",
+     "url": "https://www.thredup.com/product/women/fixture/100019",
+     "date": "2026-05-14"
+    },
+    {
+     "title": "St. John navy leather blazer",
+     "price": "$98.08",
+     "url": "https://www.thredup.com/product/women/fixture/100020",
+     "date": "2026-09-19"
+    },
+    {
+     "title": "90s Gucci light blue satin fur coat vintage",
+     "price": "$594.42",
+     "url": "https://www.thredup.com/product/women/fixture/100021",
+     "date": "2026-10-02"
+    },
+    {
+     "title": "vintage 70s Prada white satin pleated skirt vintage",
+     "price": "$792.39",
+     "url": "https://www.thredup.com/product/women/fixture/100022",
+     "date": "2026-11-12"
+    },
+    {
+     "title": "Y2K Ralph Lauren camel linen cardigan",
+     "price": "$665.82",
+     "url": "https://www.thredup.com/product/women/fixture/100023",
+     "date": "2026-07-01"
+    },
+    {
+     "title": "vintage 80s Prada silver mohair ballet flats cropped",
+     "price": "$694.59",
+     "url": "https://www.thredup.com/product/women/fixture/100024",
+     "date": "2026-06-19"
+    },
+    {
+     "title": "90s Ann Taylor navy sequin pumps pearl buttons",
+     "price": "$897.47",
+     "url": "https://www.thredup.com/product/women/fixture/100025",
+     "date": "2026-03-20"
+    },
+    {
+     "title": "St. John pink velvet fur coat vintage",
+     "price": "$876.38",
+     "url": "https://www.thredup.com/product/women/fixture/100026",
+     "date": "2026-05-01"
+    },
+    {
+     "title": "90s Missoni emerald green tweed turtleneck sweater fringe",
+     "price": "$702.29",
+     "url": "https://www.thredup.com/product/women/fixture/100027",
+     "date": "2026-11-08"
+    },
+    {
+     "title": "Oleg Cassini chocolate brown lace mules vintage",
+     "price": "$506.08",
+     "url": "https://www.thredup.com/product/women/fixture/100028",
+     "date": "2026-05-26"
+    },
+    {
+     "title": "Herve Leger camel sequin blouse beaded",
+     "price": "$248.48",
+     "url": "https://www.thredup.com/product/women/fixture/100029",
+     "date": "2026-06-05"
+    },
+    {
+     "title": "Vince plum cashmere mules",
+     "price": "$590.44",
+     "url": "https://www.thredup.com/product/women/fixture/100030",
+     "date": "2026-09-27"
+    },
+    {
+     "title": "90s Halston black shearling knee-high boots vintage",
+     "price": "$880.64",
+     "url": "https://www.thredup.com/product/women/fixture/100031",
+     "date": "2026-08-02"
+    },
+    {
+     "title": "Halston olive lace turtleneck sweater pearl buttons",
+     "price": "$878.91",
+     "url": "https://www.thredup.com/product/women/fixture/100032",
+     "date": "2026-04-18"
+    },
+    {
+     "title": "vintage 70s Prada burgundy velvet wide leg pants vintage",
+     "price": "$419.94",
+     "url": "https://www.thredup.com/product/women/fixture/100033",
+     "date": "2026-08-26"
+    },
+    {
+     "title": "vintage 70s Max Mara red shearling pleated skirt gold hardware",
+     "price": "$444.10",
+     "url": "https://www.thredup.com/product/women/fixture/100034",
+     "date": "2026-01-12"
+    },
+    {
+     "title": "Y2K Halston light blue leather tote bag",
+     "price": "$279.65",
+     "url": "https://www.thredup.com/product/women/fixture/100035",
+     "date": "2026-09-24"
+    },
+    {
+     "title": "Jimmy Choo pink suede evening gown cropped",
+     "price": "$521.78",
+     "url": "https://www.thredup.com/product/women/fixture/100036",
+     "date": "2026-07-13"
+    },
+    {
+     "title": "Halston pink silk loafers gold hardware",
+     "price": "$663.33",
+     "url": "https://www.thredup.com/product/women/fixture/100037",
+     "date": "2026-06-18"
+    },
+    {
+     "title": "vintage 70s St. John red wool blazer mini",
+     "price": "$267.74",
+     "url": "https://www.thredup.com/product/women/fixture/100038",
+     "date": "2026-03-13"
+    },
+    {
+     "title": "60s mod Herve Leger emerald green velvet mules gold hardware",
+     "price": "$653.95",
+     "url": "https://www.thredup.com/product/women/fixture/100039",
+     "date": "2026-01-06"
+    },
+    {
+     "title": "Missoni black silk tank top vintage",
+     "price": "$795.86",
+     "url": "https://www.thredup.com/product/women/fixture/100040",
+     "date": "2026-11-25",
+     "sold": true
+    },
+    {
+     "title": "Gucci burgundy wool clutch mini",
+     "price": "$151.49",
+     "url": "https://www.thredup.com/product/women/fixture/100041",
+     "date": "2026-10-08"
+    },
+    {
+     "title": "60s mod Prada ivory linen loafers beaded",
+     "price": "$247.38",
+     "url": "https://www.thredup.com/product/women/fixture/100042",
+     "date": "2026-05-21"
+    },
+    {
+     "title": "60s mod Diane von Furstenberg ivory sequin tank top fringe",
+     "price": "$748.35",
+     "url": "https://www.thredup.com/product/women/fixture/100043",
+     "date": "2026-11-27"
+    },
+    {
+     "title": "90s Vince ivory silk loafers belted",
+     "price": "$452.91",
+     "url": "https://www.thredup.com/product/women/fixture/100044",
+     "date": "2026-05-09"
+    }
+   ]
+  }
+ ],
+ "tastereport.nameAsked": "1"
+}

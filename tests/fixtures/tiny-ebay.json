@@ -1,0 +1,98 @@
+{
+ "tastereport.syncs.v1": [
+  {
+   "app": "tastereport",
+   "version": 7,
+   "source": "eBay",
+   "kind": "saves",
+   "syncedAt": "2026-11-29T18:00:00.000Z",
+   "items": [
+    {
+     "title": "90s Jimmy Choo pink sequin ballet flats fringe",
+     "price": "$806.90",
+     "url": "https://www.ebay.com/itm/100000",
+     "date": "2026-10-18",
+     "image": "https://i.ebayimg.com/images/g/FIXTURE-100000/s-l500.jpg"
+    },
+    {
+     "title": "60s mod Vince light blue mohair evening gown fox fur trim",
+     "price": "$227.34",
+     "url": "https://www.ebay.com/itm/100001",
+     "date": "2026-10-03",
+     "image": "https://i.ebayimg.com/images/g/FIXTURE-100001/s-l500.jpg"
+    },
+    {
+     "title": "60s mod Jimmy Choo black linen blouse vintage",
+     "price": "$293.10",
+     "url": "https://www.ebay.com/itm/100002",
+     "date": "2026-07-09",
+     "image": "https://i.ebayimg.com/images/g/FIXTURE-100002/s-l500.jpg"
+    },
+    {
+     "title": "Y2K Gucci silver sequin loafers pearl buttons",
+     "price": "$316.25",
+     "url": "https://www.ebay.com/itm/100003",
+     "date": "2026-09-18",
+     "image": "https://i.ebayimg.com/images/g/FIXTURE-100003/s-l500.jpg"
+    },
+    {
+     "title": "Marvin Richards olive shearling evening gown cropped",
+     "price": "$36.89",
+     "url": "https://www.ebay.com/itm/100004",
+     "date": "2026-06-12",
+     "image": "https://i.ebayimg.com/images/g/FIXTURE-100004/s-l500.jpg"
+    },
+    {
+     "title": "Y2K Chanel olive denim mules fox fur trim",
+     "price": "$782.49",
+     "url": "https://www.ebay.com/itm/100005",
+     "date": "2026-07-17",
+     "image": "https://i.ebayimg.com/images/g/FIXTURE-100005/s-l500.jpg"
+    },
+    {
+     "title": "60s mod Frye emerald green sequin slip dress beaded",
+     "price": "$514.14",
+     "url": "https://www.ebay.com/itm/100006",
+     "date": "2026-08-17",
+     "image": "https://i.ebayimg.com/images/g/FIXTURE-100006/s-l500.jpg"
+    },
+    {
+     "title": "vintage 70s Herve Leger light blue cashmere pumps pearl buttons",
+     "price": "$478.05",
+     "url": "https://www.ebay.com/itm/100007",
+     "date": "2026-11-04",
+     "image": "https://i.ebayimg.com/images/g/FIXTURE-100007/s-l500.jpg"
+    },
+    {
+     "title": "60s mod Manolo Blahnik red satin bandage dress",
+     "price": "$569.60",
+     "url": "https://www.ebay.com/itm/100008",
+     "date": "2026-08-22",
+     "image": "https://i.ebayimg.com/images/g/FIXTURE-100008/s-l500.jpg"
+    },
+    {
+     "title": "vintage 80s Ann Taylor pink tweed blazer mini",
+     "price": "$722.82",
+     "url": "https://www.ebay.com/itm/100009",
+     "date": "2026-09-23",
+     "image": "https://i.ebayimg.com/images/g/FIXTURE-100009/s-l500.jpg"
+    },
+    {
+     "title": "Y2K Tory Burch navy wool slip dress",
+     "price": "$44.30",
+     "url": "https://www.ebay.com/itm/100010",
+     "date": "2026-11-20",
+     "image": "https://i.ebayimg.com/images/g/FIXTURE-100010/s-l500.jpg"
+    },
+    {
+     "title": "60s mod Halston burgundy suede slip dress pearl buttons",
+     "price": "$444.73",
+     "url": "https://www.ebay.com/itm/100011",
+     "date": "2026-09-25",
+     "image": "https://i.ebayimg.com/images/g/FIXTURE-100011/s-l500.jpg"
+    }
+   ]
+  }
+ ],
+ "tastereport.nameAsked": "1"
+}

@@ -1,0 +1,360 @@
+{
+ "tastereport.syncs.v1": [
+  {
+   "app": "tastereport",
+   "version": 7,
+   "source": "eBay",
+   "kind": "saves",
+   "syncedAt": "2026-11-29T18:00:00.000Z",
+   "items": [
+    {
+     "title": "Tory Burch pink suede wide leg pants pearl buttons",
+     "price": "$880.55",
+     "url": "https://www.ebay.com/itm/100000",
+     "date": "2026-11-26",
+     "image": "https://i.ebayimg.com/images/g/FIXTURE-100000/s-l500.jpg"
+    },
+    {
+     "title": "Gucci emerald green leather ballet flats mini",
+     "price": "$887.38",
+     "url": "https://www.ebay.com/itm/100001",
+     "date": "2026-10-22",
+     "image": "https://i.ebayimg.com/images/g/FIXTURE-100001/s-l500.jpg"
+    },
+    {
+     "title": "vintage 80s Herve Leger ivory velvet ballet flats fox fur trim",
+     "price": "$820.37",
+     "url": "https://www.ebay.com/itm/100002",
+     "date": "2026-01-27",
+     "image": "https://i.ebayimg.com/images/g/FIXTURE-100002/s-l500.jpg"
+    },
+    {
+     "title": "Coach burgundy linen tote bag beaded",
+     "price": "$538.48",
+     "url": "https://www.ebay.com/itm/100003",
+     "date": "2026-07-24",
+     "image": "https://i.ebayimg.com/images/g/FIXTURE-100003/s-l500.jpg"
+    },
+    {
+     "title": "Diane von Furstenberg olive satin turtleneck sweater pearl buttons",
+     "price": "$44.07",
+     "url": "https://www.ebay.com/itm/100004",
+     "date": "2026-09-05",
+     "image": "https://i.ebayimg.com/images/g/FIXTURE-100004/s-l500.jpg"
+    },
+    {
+     "title": "Y2K Vince chocolate brown silk tote bag",
+     "price": "$183.49",
+     "url": "https://www.ebay.com/itm/100005",
+     "date": "2026-06-13",
+     "image": "https://i.ebayimg.com/images/g/FIXTURE-100005/s-l500.jpg"
+    },
+    {
+     "title": "St. John red cashmere clutch mini",
+     "price": "$373.07",
+     "url": "https://www.ebay.com/itm/100006",
+     "date": "2026-10-13",
+     "image": "https://i.ebayimg.com/images/g/FIXTURE-100006/s-l500.jpg"
+    },
+    {
+     "title": "vintage 70s Prada camel suede shoulder bag fox fur trim",
+     "price": "$276.63",
+     "url": "https://www.ebay.com/itm/100007",
+     "date": "2026-07-28",
+     "image": "https://i.ebayimg.com/images/g/FIXTURE-100007/s-l500.jpg"
+    }
+   ]
+  },
+  {
+   "app": "tastereport",
+   "version": 7,
+   "source": "eBay",
+   "kind": "purchases",
+   "syncedAt": "2026-11-29T18:00:00.000Z",
+   "items": [
+    {
+     "title": "Prada ivory suede cardigan",
+     "price": "$15.75",
+     "url": "https://www.ebay.com/itm/101000",
+     "date": "2026-01-14",
+     "image": "https://i.ebayimg.com/images/g/FIXTURE-101000/s-l500.jpg"
+    },
+    {
+     "title": "Diane von Furstenberg silver lace blouse",
+     "price": "$115.51",
+     "url": "https://www.ebay.com/itm/101001",
+     "date": "2026-02-06",
+     "image": "https://i.ebayimg.com/images/g/FIXTURE-101001/s-l500.jpg"
+    },
+    {
+     "title": "vintage 70s Ralph Lauren navy shearling cardigan",
+     "price": "$55.95",
+     "url": "https://www.ebay.com/itm/101002",
+     "date": "2026-09-12",
+     "image": "https://i.ebayimg.com/images/g/FIXTURE-101002/s-l500.jpg",
+     "sold": true
+    },
+    {
+     "title": "Y2K Ann Taylor pink leather ballet flats monogram",
+     "price": "$37.91",
+     "url": "https://www.ebay.com/itm/101003",
+     "date": "2026-02-13",
+     "image": "https://i.ebayimg.com/images/g/FIXTURE-101003/s-l500.jpg"
+    },
+    {
+     "title": "Escada red cashmere cardigan",
+     "price": "$27.21",
+     "url": "https://www.ebay.com/itm/101004",
+     "date": "2026-06-27",
+     "image": "https://i.ebayimg.com/images/g/FIXTURE-101004/s-l500.jpg"
+    },
+    {
+     "title": "Gucci ivory wool mules gold hardware",
+     "price": "$76.13",
+     "url": "https://www.ebay.com/itm/101005",
+     "date": "2026-05-27",
+     "image": "https://i.ebayimg.com/images/g/FIXTURE-101005/s-l500.jpg"
+    },
+    {
+     "title": "vintage 70s Halston camel silk evening gown",
+     "price": "$104.71",
+     "url": "https://www.ebay.com/itm/101006",
+     "date": "2026-03-26",
+     "image": "https://i.ebayimg.com/images/g/FIXTURE-101006/s-l500.jpg"
+    },
+    {
+     "title": "Y2K Halston silver shearling loafers fringe",
+     "price": "$51.24",
+     "url": "https://www.ebay.com/itm/101007",
+     "date": "2026-03-24",
+     "image": "https://i.ebayimg.com/images/g/FIXTURE-101007/s-l500.jpg"
+    },
+    {
+     "title": "Missoni red suede tank top vintage",
+     "price": "$86.12",
+     "url": "https://www.ebay.com/itm/101008",
+     "date": "2026-04-16",
+     "image": "https://i.ebayimg.com/images/g/FIXTURE-101008/s-l500.jpg"
+    },
+    {
+     "title": "60s mod Ann Taylor leopard tweed pumps cropped",
+     "price": "$88.45",
+     "url": "https://www.ebay.com/itm/101009",
+     "date": "2026-06-10",
+     "image": "https://i.ebayimg.com/images/g/FIXTURE-101009/s-l500.jpg"
+    },
+    {
+     "title": "Y2K Max Mara pink lace trench coat cropped",
+     "price": "$84.73",
+     "url": "https://www.ebay.com/itm/101010",
+     "date": "2026-05-05",
+     "image": "https://i.ebayimg.com/images/g/FIXTURE-101010/s-l500.jpg"
+    },
+    {
+     "title": "vintage 80s Manolo Blahnik plum silk tote bag quilted",
+     "price": "$98.95",
+     "url": "https://www.ebay.com/itm/101011",
+     "date": "2026-11-16",
+     "image": "https://i.ebayimg.com/images/g/FIXTURE-101011/s-l500.jpg"
+    },
+    {
+     "title": "Y2K Marvin Richards emerald green leather slip dress pearl buttons",
+     "price": "$61.37",
+     "url": "https://www.ebay.com/itm/101012",
+     "date": "2026-04-20",
+     "image": "https://i.ebayimg.com/images/g/FIXTURE-101012/s-l500.jpg"
+    },
+    {
+     "title": "90s St. John burgundy leather blazer quilted",
+     "price": "$53.35",
+     "url": "https://www.ebay.com/itm/101013",
+     "date": "2026-08-01",
+     "image": "https://i.ebayimg.com/images/g/FIXTURE-101013/s-l500.jpg"
+    },
+    {
+     "title": "90s St. John emerald green wool bandage dress fringe",
+     "price": "$32.37",
+     "url": "https://www.ebay.com/itm/101014",
+     "date": "2026-08-26",
+     "image": "https://i.ebayimg.com/images/g/FIXTURE-101014/s-l500.jpg"
+    },
+    {
+     "title": "Frye emerald green sequin blouse fox fur trim",
+     "price": "$22.02",
+     "url": "https://www.ebay.com/itm/101015",
+     "date": "2026-10-25",
+     "image": "https://i.ebayimg.com/images/g/FIXTURE-101015/s-l500.jpg"
+    },
+    {
+     "title": "vintage 80s Tory Burch camel wool turtleneck sweater quilted",
+     "price": "$43.57",
+     "url": "https://www.ebay.com/itm/101016",
+     "date": "2026-01-08",
+     "image": "https://i.ebayimg.com/images/g/FIXTURE-101016/s-l500.jpg"
+    },
+    {
+     "title": "90s Herve Leger emerald green sequin bandage dress gold hardware",
+     "price": "$100.91",
+     "url": "https://www.ebay.com/itm/101017",
+     "date": "2026-07-22",
+     "image": "https://i.ebayimg.com/images/g/FIXTURE-101017/s-l500.jpg"
+    },
+    {
+     "title": "90s Diane von Furstenberg emerald green sequin evening gown beaded",
+     "price": "$48.93",
+     "url": "https://www.ebay.com/itm/101018",
+     "date": "2026-07-24",
+     "image": "https://i.ebayimg.com/images/g/FIXTURE-101018/s-l500.jpg"
+    },
+    {
+     "title": "60s mod St. John pink sequin tote bag",
+     "price": "$82.76",
+     "url": "https://www.ebay.com/itm/101019",
+     "date": "2026-04-19",
+     "image": "https://i.ebayimg.com/images/g/FIXTURE-101019/s-l500.jpg"
+    },
+    {
+     "title": "Oleg Cassini white shearling mules fox fur trim",
+     "price": "$55.08",
+     "url": "https://www.ebay.com/itm/101020",
+     "date": "2026-06-08",
+     "image": "https://i.ebayimg.com/images/g/FIXTURE-101020/s-l500.jpg"
+    },
+    {
+     "title": "60s mod Frye ivory silk knee-high boots",
+     "price": "$95.62",
+     "url": "https://www.ebay.com/itm/101021",
+     "date": "2026-09-20",
+     "image": "https://i.ebayimg.com/images/g/FIXTURE-101021/s-l500.jpg"
+    },
+    {
+     "title": "Manolo Blahnik black cashmere tank top belted",
+     "price": "$24.05",
+     "url": "https://www.ebay.com/itm/101022",
+     "date": "2026-01-28",
+     "image": "https://i.ebayimg.com/images/g/FIXTURE-101022/s-l500.jpg"
+    },
+    {
+     "title": "Y2K Chanel white cashmere fur coat mini",
+     "price": "$38.73",
+     "url": "https://www.ebay.com/itm/101023",
+     "date": "2026-03-16",
+     "image": "https://i.ebayimg.com/images/g/FIXTURE-101023/s-l500.jpg"
+    },
+    {
+     "title": "Y2K St. John silver mohair shoulder bag cropped",
+     "price": "$104.02",
+     "url": "https://www.ebay.com/itm/101024",
+     "date": "2026-04-03",
+     "image": "https://i.ebayimg.com/images/g/FIXTURE-101024/s-l500.jpg"
+    },
+    {
+     "title": "vintage 80s Marvin Richards emerald green mohair turtleneck sweater cropped",
+     "price": "$33.10",
+     "url": "https://www.ebay.com/itm/101025",
+     "date": "2026-11-07",
+     "image": "https://i.ebayimg.com/images/g/FIXTURE-101025/s-l500.jpg"
+    },
+    {
+     "title": "60s mod Diane von Furstenberg leopard denim tote bag",
+     "price": "$41.52",
+     "url": "https://www.ebay.com/itm/101026",
+     "date": "2026-06-27",
+     "image": "https://i.ebayimg.com/images/g/FIXTURE-101026/s-l500.jpg"
+    },
+    {
+     "title": "vintage 80s Max Mara leopard shearling fur coat vintage",
+     "price": "$53.35",
+     "url": "https://www.ebay.com/itm/101027",
+     "date": "2026-03-21",
+     "image": "https://i.ebayimg.com/images/g/FIXTURE-101027/s-l500.jpg"
+    },
+    {
+     "title": "Oleg Cassini pink denim evening gown",
+     "price": "$97.74",
+     "url": "https://www.ebay.com/itm/101028",
+     "date": "2026-04-06",
+     "image": "https://i.ebayimg.com/images/g/FIXTURE-101028/s-l500.jpg"
+    },
+    {
+     "title": "Y2K Manolo Blahnik pink tweed evening gown gold hardware",
+     "price": "$117.49",
+     "url": "https://www.ebay.com/itm/101029",
+     "date": "2026-03-15",
+     "image": "https://i.ebayimg.com/images/g/FIXTURE-101029/s-l500.jpg"
+    },
+    {
+     "title": "vintage 70s Coach light blue silk tote bag quilted",
+     "price": "$40.04",
+     "url": "https://www.ebay.com/itm/101030",
+     "date": "2026-08-03",
+     "image": "https://i.ebayimg.com/images/g/FIXTURE-101030/s-l500.jpg"
+    },
+    {
+     "title": "Herve Leger chocolate brown lace fur coat monogram",
+     "price": "$26.44",
+     "url": "https://www.ebay.com/itm/101031",
+     "date": "2026-03-02",
+     "image": "https://i.ebayimg.com/images/g/FIXTURE-101031/s-l500.jpg"
+    },
+    {
+     "title": "90s Oleg Cassini emerald green velvet blouse quilted",
+     "price": "$65.10",
+     "url": "https://www.ebay.com/itm/101032",
+     "date": "2026-08-04",
+     "image": "https://i.ebayimg.com/images/g/FIXTURE-101032/s-l500.jpg"
+    },
+    {
+     "title": "vintage 70s Tory Burch camel velvet shoulder bag beaded",
+     "price": "$104.59",
+     "url": "https://www.ebay.com/itm/101033",
+     "date": "2026-01-23",
+     "image": "https://i.ebayimg.com/images/g/FIXTURE-101033/s-l500.jpg"
+    },
+    {
+     "title": "90s Ralph Lauren black linen loafers",
+     "price": "$42.21",
+     "url": "https://www.ebay.com/itm/101034",
+     "date": "2026-10-25",
+     "image": "https://i.ebayimg.com/images/g/FIXTURE-101034/s-l500.jpg"
+    },
+    {
+     "title": "Y2K St. John burgundy linen mules cropped",
+     "price": "$46.20",
+     "url": "https://www.ebay.com/itm/101035",
+     "date": "2026-01-01",
+     "image": "https://i.ebayimg.com/images/g/FIXTURE-101035/s-l500.jpg"
+    },
+    {
+     "title": "90s Ralph Lauren ivory wool mules",
+     "price": "$116.91",
+     "url": "https://www.ebay.com/itm/101036",
+     "date": "2026-02-07",
+     "image": "https://i.ebayimg.com/images/g/FIXTURE-101036/s-l500.jpg"
+    },
+    {
+     "title": "90s Chanel emerald green leather slip dress belted",
+     "price": "$85.09",
+     "url": "https://www.ebay.com/itm/101037",
+     "date": "2026-09-23",
+     "image": "https://i.ebayimg.com/images/g/FIXTURE-101037/s-l500.jpg"
+    },
+    {
+     "title": "Marvin Richards white velvet fur coat beaded",
+     "price": "$17.09",
+     "url": "https://www.ebay.com/itm/101038",
+     "date": "2026-01-03",
+     "image": "https://i.ebayimg.com/images/g/FIXTURE-101038/s-l500.jpg"
+    },
+    {
+     "title": "90s Vince silver wool slip dress cropped",
+     "price": "$51.67",
+     "url": "https://www.ebay.com/itm/101039",
+     "date": "2026-06-04",
+     "image": "https://i.ebayimg.com/images/g/FIXTURE-101039/s-l500.jpg"
+    }
+   ]
+  }
+ ],
+ "tastereport.nameAsked": "1"
+}

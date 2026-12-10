@@ -1,0 +1,32 @@
+{
+ "tastereport.syncs.v1": [
+  {
+   "app": "tastereport",
+   "version": 7,
+   "source": "Poshmark",
+   "kind": "saves",
+   "syncedAt": "2026-11-29T18:00:00.000Z",
+   "items": [
+    {
+     "title": "Dress",
+     "price": "",
+     "url": "https://poshmark.com/listing/fixture-100000",
+     "date": "2026-09-22"
+    },
+    {
+     "title": "Bag",
+     "price": "",
+     "url": "https://poshmark.com/listing/fixture-100001",
+     "date": "2026-06-15"
+    },
+    {
+     "title": "Top",
+     "price": "",
+     "url": "https://poshmark.com/listing/fixture-100002",
+     "date": "2026-08-23"
+    }
+   ]
+  }
+ ],
+ "tastereport.nameAsked": "1"
+}

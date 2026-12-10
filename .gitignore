@@ -1,0 +1,10 @@
+report.html
+__pycache__/
+*.zip
+snapshots/
+# Build output (rebuild with python3 build.py)
+dist/
+# Private: never uploaded
+CLAUDE.local.md
+local-settings.json
+private/
